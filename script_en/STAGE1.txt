@@ -1,0 +1,101 @@
+000	Huh? Nobody's here.
+001	Oh well, guess I'll try somewhere else...
+002	...Oh, Hijiri's here. Heeey, Hijiri!!
+003	Oh, Uno. Hello. It's rare to see you in the library.
+004	The only books I read are manga!
+005	Ufufu, that's so like you, Uno. So, what can I do for you?
+006	Actually, I want you to play a round of UNO with me. Okay?
+007	UNO...? I don't mind.
+008	Alright, let's get started!
+009	Hijiriii! Can I ask you for another round?
+010	Yes, I don't mind.
+011	Alright, let's get right to it!!
+012	You're back again? You really are full of energy, Uno. But,
+013	why not play the other members too? It'd be good practice.
+014	Alright, I won!! That was fun, Hijiri.
+015	You truly enjoy playing UNO from the heart, Uno. I respect that.
+016	That's kinda embarrassing~ You said it with a straight face.
+017	Ugh, I lost~! Hijiri, you're pretty tough.
+018	Oh, no, I'm still not very good...
+019	No way. But I won't lose the next round!!
+020	First time I've been in the council room. Oh? Someone's here...
+021	KATSU~~!!! Halt! You there, male student! What are you doing here?!
+022	Whoa! (Who's this old guy?) I-I'm the UNO Club ace, Shun'ichi Uno!
+023	This is the student council room! No entry without permission!
+024	O-okay, I get it! I'm leaving.
+025	Oh, Uno! You're always late. What's gotten into you?
+026	I heard, President! There's an "All-Japan HS UNO Championship"!
+027	Honestly... When it's about UNO, your ears are sharp.
+028	Can't wait! I get to play against UNO lovers from all over Japan!
+029	Don't jump the gun! You have to be a club regular to enter.
+030	Heh! For the club's ace like me, being a regular is a piece of cake!
+031	Say that after you've at least beaten every club member.
+032	So if I beat everyone, I can become a regular? Sounds fun!
+033	Right. All three should still be at school. Find them and play them.
+034	Though with your current skills, I doubt you can do it.
+035	So I just need to beat Hijiri, Misa, and that jerk Takami!?
+036	It's a promise, President. That regular spot is mine!
+037	Looks like you had a match. So, how did it go?
+038	A piece of cake? That's one step closer to being a regular!
+039	That's only the first one. If you're celebrating already...
+040	Just so you know, this confidence is the real deal!
+041	I'm back, President! I won, no problem!
+042	Better than I expected. Wish you'd put this drive into the club.
+043	Say what you want, but don't forget, President! One left!
+044	It's not decided yet. Carelessness leads to failure.
+045	The regular spot's right in front of me! I'm on a roll!
+046	Well? Did you beat all the members?
+047	I'm just getting started!
+048	Well, give it your best shot.
+049	The nurse's office is the slackers' hangout. Maybe someone's... hm?
+050	Waaah. I got caught~
+051	???? Who are you?
+052	That's a secret. Bye-bye, mister.
+053	????? What was that about?
+054	Huh? Nobody's here.
+055	Oh well, guess I'll try somewhere else...
+056	Oh, there you are, Takami!
+057	Hmph. Noisy as always, Uno.
+058	Play a round with me. Right now, right here!!
+059	I'd advise against it. Your sloppy, wasteful play
+060	is no match for my thoroughly calculated play.
+061	Quit yapping. A match settles it faster. Let's go!
+062	Takami! I'm getting payback for that last match!
+063	I don't know how many losses it'll take, but keep it reasonable.
+064	You can only talk big for now.
+065	What is it, Uno? You still want to play?
+066	You won, so aren't you satisfied? I'm busy. Go elsewhere.
+067	Unbelievable... that I would make a mistake.
+068	See, Takami? You never know how a match ends till it's over.
+069	Hmph. From someone who mistakes luck for skill, I'm not upset.
+070	That's just a sore loser talking, Takami!
+071	A foregone conclusion. Right, Uno?
+072	Fix that personality or you'll never win. Not in your lifetime.
+073	Dammit, I'm definitely gonna beat you!
+074	Yahoo, Shun-chan, how've you been?
+075	Oh, it's Misa! I was looking for you!!
+076	Huh? You came chasing after me? I'm so happy, Shun-chan!!
+077	At last our future together is promised!!
+078	Don't go promising stuff!! I just want you to play UNO with me!!
+079	Whaaat, how boring. Getting my hopes up like that!
+080	You did that all on your own... Anyway, let's play UNO.
+081	Ah, you're back again~.
+082	Misa! Let's play!
+083	...UNO, of course. You really can't stop once it's about UNO...
+084	I'm happy you came, but right now I'm depressed from losing.
+085	Once I bounce back, I'll pay you back big time, Shun-chan~!!
+086	Alright, I won!! You're still too soft, Misa.
+087	Ouch, that's a little shocking.
+088	And I thought I'd gotten better than before...
+089	"UNO wasn't built in a day"!!
+090	Dammit~!! You got me.
+091	Hehe, that feels good. Have you gotten weaker, Shun-chan?
+092	What~! I'll pay you back for this real soon!!
+093	!? What do you want?
+094	KATSU~~!!! You there! You're UNO Club first-year Shun'ichi Uno?!
+095	Yeah, that's me! Need something, old man?
+096	I'm no old man! I am disciplinary chief, third-year Sho Kagura!
+097	Today you've been summoned by the council president! To his office!
+098	Dunno what this is about, but I've got no time for you! See ya.
+099	Then I'll take you by force. Nuhaaaah!!!
+100	Whoa! Hold on, hey, wait! Waaaah!!

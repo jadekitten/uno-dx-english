@@ -1,0 +1,509 @@
+wait 30
+load match1
+wait 30
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+press Left 4
+wait 15
+press A 4
+wait 90
+snap
+save match2
+exit

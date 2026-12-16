@@ -1,0 +1,143 @@
+000	Oh, Uno, out for a walk too? That's rare.
+001	The whole school's been on edge lately. Nobody plays normal UNO.
+002	True... maybe it's the tournament. Nobody seems to be having fun.
+003	Then, President, how about we try some "fun UNO"!!
+004	Oh, that might be nice. Alright, let's enjoy it for once.
+005	Uno. Think of this tournament as a rehearsal for the championship.
+006	So if I win here, the Nationals will be a breeze!
+007	Sometimes you get carried away! Let's practice for the tournament.
+008	Got it. I'm always up for UNO!
+009	First time in days I've played UNO like this.
+010	Really, that was fun.
+011	But UNO is UNO. I hate losing. I'm going for the win!
+012	Let's both do our best. But I'll leave the hot-blooded play to you.
+013	I'll play at my own pace. Nice and relaxed.
+014	However good you are in practice, it's pointless if you blow it.
+015	On that point, you worry me the most...
+016	Alright, for the real thing I'll stay focused!
+017	Huh? Nobody's here.
+018	Oh well, guess I'll try somewhere else...
+019	If it isn't Uno. I hear you've entered the UNO tournament.
+020	Wait, you're running it, President. So you like UNO now?
+021	You think so? That I held this tournament because I like UNO?
+022	Huh? Isn't that it?
+023	Never mind. What's your goal? Prize money? Hawaii?
+024	Tsk tsk, wrong!! My goal is one thing only. Winning it all!!
+025	...Oh, interesting. Someone who actually says that seriously.
+026	Really? I'd say that's pretty normal.
+027	Well, do enjoy yourself as best you can.
+028	Huh? Just you today, Hijiri? Where's everyone else?
+029	Everyone's at the gym... Aren't you going, Uno?
+030	Huh? What's at the gym?
+031	You didn't know? The "School UNO Tournament" starts today.
+032	The student council is hosting it. Anyone at school can enter.
+033	I hear the winner gets a trip to Hawaii or prize money...
+034	What?! To think a great guy like me missed such a huge event!
+035	Then I'm entering right away. Let's go, Hijiri!
+036	I-I'll pass... I'm not confident...
+037	I'll cheer from here. For you, Uno... and for everyone.
+038	Aww, come on~! I think the important thing is to try.
+039	Alright, I'll go wild in the gym for your share too, Hijiri!
+040	I'm back, Hijiri. I cleared the qualifiers easily.
+041	Congratulations. Next are the main rounds.
+042	The real deal starts now. I'm fired up!
+043	So the tournament's entering the second half. Next, the semifinals.
+044	Somehow, I'm the one getting nervous.
+045	It's fine! Believe in the skills of the club's ace!
+046	How were the semifinals?
+047	Perfect! Maybe it's all thanks to your cheering, Hijiri?
+048	Huh...? Oh, no, I didn't do anything...
+049	I'm counting on your cheers one last time! The final's mine!
+050	How's the tournament going?
+051	No need to worry, Hijiri!
+052	Then... Uno, good luck...
+053	Huh? Nobody's here.
+054	Oh well, guess I'll try somewhere else...
+055	Oh? Everyone's here! So these are the six in the qualifier.
+056	So you showed up, Uno. The 500,000 yen is mine. You're not needed.
+057	Prize money? Gonna sink it into some weird computer again?
+058	Kukuku. My life plan is beyond your brain, Uno.
+059	Say what you want. Just try to look cool in front of the president.
+060	Ah... th-that's right, Ch-Chitose is watching! If I l-l-lose...
+061	Oops, sorry. You were so calm, too... Whoa, it's starting.
+062	Alright, first I'll breeze through the qualifiers.
+063	Nwaaaah! M-my life plaaan!!
+064	For some reason, Takami panicking is weirdly hilarious.
+065	No way! I lost right away!!
+066	Dammit, I'm training starting tomorrow!
+067	Still, I wonder who'll win. Guess I'll watch.
+068	The main round is a five-player match. Better not let my guard down.
+069	KATSU~~!! Unooo!! You've come!!
+070	Mr. Discipline, you entered too?!
+071	I retrained myself to defeat you! Prepare yourself!!!
+072	You don't get it. It's five players. Watching only me won't win it.
+073	Ngggh~!! Curse that smart mouth of yours!!!
+074	Whoa, it's starting. Show me your strength in the match!!
+075	Cleared the main round! Easy win!
+076	Nnngh~!! Unforgivable! I'll repay this in the final tournament!!!
+077	That's finally half the tournament done. Time to reset my mood.
+078	I was so careful not to slip up! I'm mad at myself!!
+079	Dammit, I'm training starting tomorrow!
+080	Still, I wonder who'll win. Guess I'll watch.
+081	The final tournament at last! Everyone looks serious now.
+082	Um... Uno.
+083	Oh? It's Sera. Where's Yura?
+084	She's here, but nervous about the prize. She bites if you talk to her.
+085	You've got it rough too, huh.
+086	Not really. I entered because Yura invited me. Otherwise, I'd never...
+087	You two are close. Well, let's both do our best.
+088	The semifinal's mine too!!
+089	You really are amazing, Uno. Keep it up in the final.
+090	Okay! You got it!!
+091	Losing after making it this far?! Seriously!!
+092	Dammit, I'm training starting tomorrow!
+093	Still, I wonder who'll win. Guess I'll watch.
+094	This game decides the school's No.1. I'm itching to go!
+095	Uno, I knew you'd make it through too.
+096	Whoa?! That's our president! Nice going.
+097	All that's left is for me to win and close out in style. Leave it to me.
+098	Geez, don't be silly. I'm going for the win too.
+099	That's the spirit. Alright, let's settle this on the big stage!
+100	Yesss!! How about that, I'm the school's No.1!!
+101	You shine when it counts. I'll praise you today. Congrats.
+102	Oh yeah, there's prize money. Well, I'll take whatever!
+103	I blew it at the very end. Guess I'm still too soft...
+104	Dammit, I'm training starting tomorrow!
+105	Ugh, that's so uncool...
+106	What are you doing here, Takami? Gloomy as always.
+107	Don't interrupt. I'm simulating the tournament players.
+108	I'll win the 500,000 yen. With it, Chitose and I... ♥ Kukuku...
+109	Geez, playing matches would make you way stronger than that.
+110	A very you idea, king of the hill. A foolish, outdated idea.
+111	If you're gonna talk big, let's test what your abacus can do.
+112	Still punching your calculator? Practice against people!
+113	Call it a PC! Technology brings in the 500,000!
+114	If you don't play UNO... I'll pull this cord...
+115	Nooo!! My SCSI cable, more precious than life!! Okay, stop!!
+116	Hmph, as calculated. I predicted your first six cards.
+117	...That's got nothing to do with winning or losing.
+118	I will master computer theory and seize everything!!
+119	Uno, go grab your dreams on a mountain of rubble. Kukuku...
+120	A mountain of rubble? ...What's that supposed to mean?
+121	Ugh, I wasted what little time I had...
+122	It's way more reliable than your weird theories.
+123	Hmph, I expect nothing of you. As long as Chitose gets me...♥
+124	Ugh, say whatever you want.
+125	Yo, Misa. You're in the tournament too, huh.
+126	Of course, I'm going for "Hawaii"! Waikiki's waves are calling♥
+127	Marching to her own drum, as always.
+128	Oh! Since we're finally alone... right, Shun-chan♥
+129	What is it, Misa?
+130	Let's practice! With the same rules as the tournament♥
+131	Shun-chan, if I win Hawaii, want me to take you along?
+132	Hawaii or whatever, it means nothing unless you win.
+133	Good point. Then let's practice one round!
+134	Alright, felt good!! Hawaii's as good as mine.
+135	Hey now, you can't win unless you go in with a clear mind.
+136	Says you. What's your goal, Shun-chan? The money? Or Hawaii?
+137	Dummy, my goal is just one! "Victory"!!
+138	Haah~... Shun-chan really is all about UNO...
+139	Misa, you're really going for the win. But I won't lose!!
+140	Hahaha, if that happens, you'll take me to Hawaii. Thanks in advance♥
+141	...Sometimes I think you're pretty amazing.
+142	Somehow I made it around the whole school. That was pretty fun!

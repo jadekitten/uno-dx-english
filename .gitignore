@@ -1,0 +1,18 @@
+# game data, disc images, emulator state and generated output are not part of the repo
+build/
+files/
+files_out/
+orig/
+med/
+script_jp/
+mame/dump/
+mame/snap/
+mame/sta/
+mame/nvram_good/
+__pycache__/
+*.pyc
+*.bin
+*.BIN
+*.chd
+*.cue
+*.iso

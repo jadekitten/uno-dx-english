@@ -1,0 +1,46 @@
+:RESET | Reset Button
+:RESET | Tray Close
+:RESET | Tray Open Button
+:ctrl1:joypad:JOY | C
+:ctrl1:joypad:JOY | B
+:ctrl1:joypad:JOY | A
+:ctrl1:joypad:JOY | P1 Right
+:ctrl1:joypad:JOY | P1 Left
+:ctrl1:joypad:JOY | P1 Down
+:ctrl1:joypad:JOY | Z
+:ctrl1:joypad:JOY | Y
+:ctrl1:joypad:JOY | X
+:ctrl1:joypad:JOY | P1 Start
+:ctrl1:joypad:JOY | P1 Up
+:ctrl1:joypad:JOY | R
+:ctrl1:joypad:JOY | L
+:ctrl2:joypad:JOY | C
+:ctrl2:joypad:JOY | B
+:ctrl2:joypad:JOY | A
+:ctrl2:joypad:JOY | P2 Right
+:ctrl2:joypad:JOY | P2 Left
+:ctrl2:joypad:JOY | P2 Down
+:ctrl2:joypad:JOY | Z
+:ctrl2:joypad:JOY | Y
+:ctrl2:joypad:JOY | X
+:ctrl2:joypad:JOY | P2 Up
+:ctrl2:joypad:JOY | P2 Start
+:ctrl2:joypad:JOY | R
+:ctrl2:joypad:JOY | L
+:fake | Master-Slave Comms
+SPACE :maincpu program
+SPACE :slave program
+SPACE :audiocpu program
+SPACE :audiocpu cpu_space
+SPACE :scu:scudsp program
+SPACE :scu:scudsp data
+SPACE :smpc regs
+SPACE :scsp rom
+SPACE :stvcd regs
+SPACE :saturn_cdb:cdbcpu program
+REGION :saturn_cdb:cdbcpu 65536
+REGION :bios 524288
+SHARE :workram_l 1048576
+SHARE :sound_ram 1048576
+SHARE :workram_h 1048576
+SHARE :share1 65536

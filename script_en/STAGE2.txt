@@ -1,0 +1,60 @@
+000	Ah, you guys!!
+001	Oh, Uno. You seem to be in a hurry. Is something wrong?
+002	Not really. It's nothing.
+003	You wretch!! How dare you be so rude to Lord Shion!!
+004	Stop it, Sho. You mustn't get angry at every word a commoner says.
+005	...I can't keep up with these guys.
+006	By the way, Uno. You're a mere "club", yet you call it a "team"?
+007	I'm in a hurry. See ya!
+008	Oh, Uno, good day. Another match?
+009	Nope. I'm looking for the president. Have you seen her, Hijiri?
+010	Hmm, I haven't seen Chitose. I'm sorry... I couldn't help.
+011	Where the heck did she go? That airhead president!!
+012	P-President!! So this is where you were~!!
+013	Oh my, Uno! What a coincidence. How's it going? Hahaha...
+014	I beat all three members. Now I can be a regular, right?
+015	Really?! Amazing, Uno, I'm impressed! You're a regular!...
+016	You're hiding something.
+017	N-not really......................................
+018	Liar!!! Let's settle it with UNO! If I win, no more secrets!!
+019	Tch, you're persistent... Why not just give up already?
+020	I won't give up till I know the truth!!
+021	I won!! Now, how about telling me the truth?
+022	It's not that I don't want to make you a regular or anything.
+023	When I read the rules closely... there's no limit on entrants.
+024	So, the championship...
+025	That's right! Every member can enter.
+026	...So... all those matches I played...
+027	Were a total "waste".
+028	P-Presideeent~!! That's not fair!!!
+029	Well, I'm a busy woman, so... Bye-bye~...
+030	President, hey, Presideeent~!!!
+031	Oh, you lost. How about it? Why not back off and not push it?
+032	As if! You won't fool me!!
+033	Yo! Shun-chan, what's up? Why the rush?
+034	Huh??? It's Misa. Have you seen the president?
+035	President Chitose left in a hurry. She asked me to watch the room.
+036	Did she say where she was going?
+037	Nope. She did ask if you'd played UNO with me, though.
+038	Looks like I've gotta settle this with the president herself.
+039	No idea what's going on, but go, go, go! Get her, get her!
+040	Alright, wait for me, President! I'm not giving up!
+041	Hey hey, Shun-chan♥ When you're done, let's go home!
+042	Hang on. I haven't settled things with the president yet.
+043	Okay then, see you later~♥
+044	Huh? Nobody's here.
+045	Oh well, guess I'll try somewhere else...
+046	Whoa, I ended up in the gym. Doesn't look like she's here.
+047	What is she thinking? With that monster ponytail head of hers.
+048	What?! Ponytail?
+049	Whoa, what the?!
+050	It's almost time for the anime "Magical Pony"!!
+051	Come on, we're going home, Sera!!
+052	H-hey, Yura!! Wait for me~~...
+053	P-pony....... Let's find the president, quick...
+054	What is it, Uno? I'm not free enough to keep humoring you.
+055	Not UNO. I'm looking for the president. Have you seen her?
+056	The president?! Uno, what business do you have with Chitose?
+057	It's none of your business. If you don't know, I'm off.
+058	Huh? Nobody's here.
+059	Oh well, guess I'll try somewhere else...

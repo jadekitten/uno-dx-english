@@ -1,0 +1,1356 @@
+wait 1200
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+wait 60
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 180
+snap
+press Down 6
+wait 60
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 180
+snap
+press A 6
+wait 240
+snap
+wait 600
+snap
+press Right 6
+wait 30
+snap
+press A 6
+wait 120
+snap
+press A 6
+wait 120
+snap
+wait 300
+snap
+wait 600
+snap
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+wait 600
+save mstart
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+press Right 4
+wait 20
+press A 4
+wait 80
+press Up 4
+wait 20
+press A 4
+wait 80
+press Left 4
+wait 20
+press A 4
+wait 80
+press Down 4
+wait 20
+press A 4
+wait 80
+snap
+exit

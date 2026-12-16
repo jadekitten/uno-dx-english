@@ -1,0 +1,280 @@
+wait 1200
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Down 6
+wait 60
+press Down 6
+wait 60
+press A 6
+wait 540
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 40
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+wait 400
+snap
+press Right 6
+wait 60
+press Right 6
+wait 60
+press A 6
+wait 300
+snap
+press A 6
+wait 300
+snap
+press Left 6
+wait 30
+press A 6
+wait 20
+snap
+wait 40
+snap
+wait 200
+snap
+wait 300
+snap
+
+wait 20
+snap
+wait 20
+snap
+wait 60
+snap
+wait 200
+snap
+exit

@@ -1,0 +1,73 @@
+wait 1200
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+wait 60
+press Down 6
+wait 150
+press Down 6
+wait 150
+press Down 6
+wait 150
+press A 6
+wait 150
+wait 200
+press A 6
+wait 150
+snap
+press Right 6
+wait 150
+snap
+press Down 6
+wait 150
+snap
+press Right 6
+wait 150
+snap
+press B 6
+wait 150
+snap
+press Down 6
+wait 150
+press A 6
+wait 150
+snap
+press Right 6
+wait 150
+snap
+press Down 6
+wait 150
+snap
+press B 6
+wait 150
+snap
+press Down 6
+wait 150
+press A 6
+wait 150
+snap
+press Right 6
+wait 150
+snap
+press Right 6
+wait 150
+snap
+press B 6
+wait 150
+snap
+exit

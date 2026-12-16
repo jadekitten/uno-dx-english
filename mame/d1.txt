@@ -1,0 +1,6 @@
+wait 30
+load smenu
+wait 30
+dump smenu
+snap
+exit

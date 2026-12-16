@@ -1,0 +1,51 @@
+wait 900
+snap
+dump title
+wait 200
+snap
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+wait 100
+snap
+dump mode
+press A 6
+wait 400
+snap
+dump free
+press B 6
+wait 300
+press Down 6
+wait 60
+press Down 6
+wait 60
+press Down 6
+wait 60
+press A 6
+wait 500
+snap
+dump option
+press B 6
+wait 300
+press Down 6
+wait 60
+press A 6
+wait 400
+snap
+dump partner
+exit

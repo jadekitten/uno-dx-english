@@ -1,0 +1,185 @@
+000	Huh? There's an elementary kid over there. How'd she get in?
+001	What's up? Are you lost? The elementary wing isn't here.
+002	Terumi's not an elementary kid! I'm a middle school third-year!
+003	Oh, my bad, my bad!! I'm Shun'ichi Uno. And you are?
+004	I'm Terumi♥ My big brother's in high school. I came to visit.
+005	By the way, Terumi, do you know UNO?
+006	UNO? What's UNO?
+007	Alright, Terumi, wanna play UNO with me? It's a real blast!
+008	Ah, it's Mr. Uno!!
+009	Did you come to see your brother again, Terumi?
+010	Big Brother's busy, so I can't see him... *sniff*...
+011	Whoa, don't cry. At times like this, let's liven up with UNO!
+012	Yeah! Terumi wants to play~! I love fun stuff♥
+013	Thanks for helping! So, Terumi, how was UNO?
+014	Yeah! Yeah! Yeah! My heart was poundiiing♥
+015	So fun it made your heart pound... Alright, let's play again, Terumi!
+016	Okay! Come visit the middle school too, Mr. Uno♥
+017	Everybody there loves fun stuff!
+018	Next time, come visit the UNO Club too, Terumi.
+019	Okaaay! I'll come play♥
+020	How was it, Terumi? Did you have fun?
+021	Yeah! Sooo much! Thank you, Mr. Uno♥
+022	I hope I get to see Big Brother soon. Bye-bye!
+023	...Oh, she's here after all! Hijiriii!
+024	Thanks for your hard work. Looking for an opponent again today?
+025	Today's UNO is "club activity". Hijiri, can you help me out?
+026	All you have to do is play UNO with me.
+027	Yes, gladly. But...
+028	You always play UNO, so it's funny that only today it's club work.
+029	Hijiri! I need your help once again.
+030	Yes. That's fine.
+031	Alright, let's play UNO right away!
+032	How was it? Was I any help?
+033	Thanks for helping! Finally, your thoughts on that game?
+034	It was so much fun... because... I got to play with you, Uno.
+035	UNO was fun, right? Okay, Hijiri!
+036	Wait, Uno. Could you help with my "club activity" next time?
+037	Sure thing! Call me anytime!
+038	How was it? Was I of any help?
+039	Sorry, sorry. It was meant to be club work, but I just had fun.
+040	Oh, it's fine. I had fun too... Please come again.
+041	If it's the whole school, I can't skip this place!
+042	KATSU~~!!! You wretch!!! What do you want?!
+043	Yo, disciplinary chief. I've got business with you. Got a sec?
+044	Are you into UNO? Don't tell me you've never heard of it.
+045	You wretch! Do you mock me?!
+046	Whoa, don't get mad! If you know it, play with me.
+047	Yo! I'm back.
+048	Well, well, if it isn't Uno. I hear Sho has been in your care.
+049	Oh, the president's here too. Perfect. Wanna play UNO?
+050	KATSU~~!!! You wretch!!! How dare you speak so to Lord Shion!
+051	Stop it, Sho. Let's hear what our guest has to say.
+052	Alright, that's the spirit!
+053	You're pretty good. But you get a little sloppy at the end.
+054	Training your body's good, but training at UNO helps too.
+055	Nnnngh~!! Curse you, Unooo!!
+056	Thanks for helping! Lastly, I'd like your thoughts on UNO.
+057	Uno! After our next match, only one of us will be left standing!
+058	You want a rematch? Okay! I'll take you on anytime!
+059	How was it, President? That's UNO for you!
+060	Hm. I mostly grasp the rules, but not the "appeal" you speak of.
+061	Huh? What are you talking about?
+062	KATSU!!! Lord Shion is expressing his displeasure with UNO!!
+063	That's a first. No one's ever said that to me.
+064	Alright, let's play again sometime! You'll get the appeal eventually!
+065	Okay, President! Let's play some UNO with gusto today!
+066	Uno, actually, there's something I'd like to ask you...
+067	...What? I'm not running errands for you~
+068	Geez, it's not that. It's about the club!
+069	I want to know what everyone at school thinks about UNO.
+070	Could you help me find out?
+071	How? I'm not doing surveys in the schoolyard.
+072	Instead of that, just playing UNO with them tells you way more.
+073	Go all over and play UNO with the people you meet!
+074	I see, that sounds fun!
+075	Go everywhere you can in the school. Don't forget the members.
+076	You know it already, but... if you're playing UNO, play to win.
+077	Heh, of course! Just watch my skills!
+078	How is it? Is everyone enjoying UNO?
+079	Totally! But it's only just begun. This school's huge.
+080	It's getting interesting. Playing UNO like this is nice too.
+081	Looks like UNO's pretty popular. Come on, keep going!
+082	There's still lots of places I haven't been!
+083	You're working hard. But there's still a long way to go.
+084	No need to worry. I get to play UNO, so no complaints here!
+085	That's about half of the school. How's it feel?
+086	They don't call it the "No.1 card game" for nothing. Who'd hate it?
+087	Finding that out is your job. I'm counting on you.
+088	Yeah! Leave it to me, President!
+089	You're working hard. Just a little more to go.
+090	I'm having fun. It's the best when a beginner gets hooked!
+091	Good work. Have you been everywhere yet?
+092	One place left and that's it. Relax, President.
+093	I'll stay sharp and play hard to the very end!
+094	Uno. Have you been all over the school?
+095	"Haste makes waste," right? I'll hit every place, leave it to me.
+096	I'm counting on you.
+097	There's always a slacker in the nurse's office! Oh... that flashy lady...
+098	Oh my, if it isn't Shun'ichi♥ Your Ms. Urara is right he-re♥
+099	Whoaaa!! Ms. Urara?! Why are you here...
+100	Ufufu. What about you, Shun'ichi? A nap? What a naughty boy♥
+101	N-no!! It's club stuff, I'm, uh, looking for UNO opponents...
+102	Oh my, what perfect timing♥ I'm sooo bored.
+103	I'll keep you company... for a looong time♥
+104	Oh, Shun'ichi. Did you come to visit me? I'm so happy♥
+105	Are you sick, Ms. Urara? You've been in the nurse's office all day.
+106	Actually, yes. Ahn, my chest feels tight. Rub it for me~♥
+107	A-all I can do is UNO! Let's settle for UNO~!
+108	Not bad, Ms. Urara! Age brings skill! Was it fun?
+109	The match is over. All that's left is your research?
+110	Go ahead, Uno. You can research me some more. Go on♥
+111	Whoa!! Hold on, Ms. Urara, wait!
+112	Ufu♥ So innocent. Let's play UNO again.
+113	Geez, I'm no match for Ms. Urara~
+114	Fufu, thank you, Uno. I had fun thanks to you.
+115	You're feeling better now. Glad UNO could help.
+116	Ahn, my chest hurts again. Shun'ichi, please, rub it♥
+117	Whoa!! This'll never end! S-sayonara~!!
+118	The gym's not great for matches. Well, I'll take a look.
+119	Hey, you there, cutie~. I'm Shun'ichi of the UNO Club! Like UNO?
+120	...Um, I'm a boy...
+121	Oh! Sorry, sorry, a boy. Then how about you, pal? Know UNO?
+122	Hey, you! Where are your eyes?! Is there such a pretty boy normally?
+123	I'm Yura. I'm a girl! This is my twin, Sera. He's a boy!!
+124	Huh, twins. As an apology for my mistake, want to play UNO?
+125	You're pretty weird... but it sounds fun. I accept your challenge!
+126	Yo, Shun'ichi!! Let's play UNO, UNO!!
+127	If everyone were as eager as Yura, it'd be a big help!!
+128	Duh!! There aren't many games this great. Right, Sera!!
+129	Y-yeah. I guess...
+130	Alright!! Then let's get the match going!
+131	Hey, this is fun. I wanna play like crazy! Sera?
+132	I guess...
+133	Yeah! Sera's loving it too, so we've just gotta get hooked!!
+134	Awesome, they like it this much...
+135	Thanks for today!! Play with me again when you're free!
+136	Nah, we'd be the ones asking you. Right, Sera!
+137	Y-yeah...
+138	Ooh~ This really is fun!!
+139	Yura plays UNO at home all day. She drags me into it too...
+140	No wonder you've got a knack for it, Sera. Yura's all momentum.
+141	Sera, you don't have to say that!
+142	What a lively duo, as always...
+143	Takami, be a good boy and cooperate today.
+144	I don't know what I gain by helping you, but fine.
+145	You tick me off every time! Today's UNO is "club activity"!!
+146	It's the president's orders. Just play along!
+147	Wh-what?! Chitose's orders?! Very well. Let's UNO.
+148	You'll report my match process to the president. Kukukuku.
+149	??? Takami... you okay?
+150	Takami seems busy with his computer, so never mind. Bye!
+151	W-wait. Nobody said no. A match is fine.
+152	You suddenly got real into UNO.
+153	Nah, I'm just serious about club activities. ...Fufufu, Chitose♥
+154	Hmph. How's that? That's my "computer play".
+155	Thanks for helping. Lastly, your thoughts on UNO?
+156	I want to master UNO theory further and be of use to Chitose!
+157	...................... "I'll try harder"... is what that means.
+158	Once the "Virtual UNO" I'm developing is complete,
+159	Chitose will surely acknowledge me!
+160	Takami, you're weirdly into the president... Eh, to each his own.
+161	Heh, not bad, Takami! Your theories help in a match too.
+162	Kukuku. You understand now? Now, about reporting this...
+163	Okay, okay. I'll report it to the president.
+164	Oh, over there is...
+165	Shun-chan! Another match? Want me to play with you?
+166	Ugh. Of course it's Misa...
+167	If you're gonna say that, I won't play.
+168	Sorry, my bad! Misa, Lady Misa! Please play UNO with me~
+169	Fine. It's for my beloved Shun. I'm the devoted type, y'know~
+170	Ugh, let's just start already!
+171	You're here, Shun-chan. It's UNO again, right?
+172	If you know, that saves time!
+173	We've even slept together in our birthday suits♥ I'll play!
+174	That was when we were little kids! Childhood friends, I swear...
+175	Thanks for helping!! Lastly, your thoughts on UNO?
+176	I got to spend time alone with Shun-chan... I'm so moved!
+177	......Whatever. So it was fun enough to be moved by.
+178	Anyway, you're pretty good! When did you get so skilled?
+179	Ahem! Well, I am a member of the club, after all.
+180	I want everyone to know about my red-hot passion for UNO~...
+181	Hmmm, something's off... Misa, can you tell what cards I have?
+182	Oh, busted? After 15 years together, I can read your habits.
+183	So that's it~! No wonder you're so tough...
+184	Somehow I made it around the whole school. That was pretty fun!

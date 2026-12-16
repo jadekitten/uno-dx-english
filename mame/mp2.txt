@@ -1,0 +1,27 @@
+wait 30
+load smenu
+wait 30
+press A 6
+wait 300
+press A 6
+wait 200
+snap
+press A 6
+wait 300
+snap
+press A 6
+wait 300
+snap
+press Right 6
+wait 100
+snap
+press Down 6
+wait 100
+snap
+press Left 6
+wait 100
+snap
+press Up 6
+wait 100
+snap
+exit

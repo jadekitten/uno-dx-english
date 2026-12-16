@@ -1,0 +1,20 @@
+wait 600
+press Right 6
+wait 20
+press Right 6
+wait 20
+press Right 6
+wait 20
+press Right 6
+wait 20
+press Right 6
+wait 20
+press Right 6
+wait 20
+snap
+press A 6
+wait 300
+snap
+wait 900
+snap
+exit

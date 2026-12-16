@@ -1,0 +1,13 @@
+wait 2500
+press Start
+wait 200
+snap
+press Down
+press Down
+snap
+press A
+wait 300
+snapevery 120
+wait 2400
+save adv1
+exit

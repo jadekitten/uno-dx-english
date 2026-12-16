@@ -1,0 +1,59 @@
+wait 1200
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+wait 60
+press Down 6
+wait 150
+press Down 6
+wait 150
+press Down 6
+wait 150
+press A 6
+wait 150
+wait 400
+snap
+press A 6
+wait 150
+wait 400
+snap
+press C 6
+wait 150
+wait 300
+snap
+press Start 6
+wait 150
+wait 300
+snap
+press Right 6
+wait 150
+wait 100
+snap
+press Left 6
+wait 150
+wait 100
+snap
+press Down 6
+wait 150
+wait 100
+snap
+press A 6
+wait 150
+wait 400
+snap
+exit

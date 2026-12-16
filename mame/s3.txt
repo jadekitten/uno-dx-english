@@ -1,0 +1,76 @@
+wait 60
+load s96
+wait 30
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+press A 4
+wait 100
+wait 120
+snap
+save smenu
+press Right 6
+wait 200
+snap
+press Right 6
+wait 200
+snap
+press Left 6
+wait 100
+press A 6
+wait 240
+snap
+wait 300
+snap
+press A 6
+wait 240
+snap
+press B 6
+wait 240
+snap
+load smenu
+wait 30
+press Right 6
+wait 60
+press Right 6
+wait 60
+press A 6
+wait 300
+snap
+press A 6
+wait 300
+snap
+press Down 6
+wait 100
+snap
+press B 6
+wait 200
+snap
+exit

@@ -1,0 +1,138 @@
+000	What's the matter, Uno? Such a scary face.
+001	Yo, President. I hear you're making some weird school rule.
+002	Hmph... You mean the "Game Ban Act"?
+003	A beautiful rule banning all games, which are pointless in school life.
+004	I won't accept a crazy rule like that!
+005	Don't you understand? What I decide is absolute at this school.
+006	Because this school revolves around me!
+007	Guess it's pointless unless you withdraw the rule yourself.
+008	Hmph... As I told you before, I've never once found
+009	anything called a game interesting since the day I was born.
+010	Then I'll make you understand how fun games are.
+011	Oh? And how will you do that?
+012	That was decided from the start. Here I come, President! UNO match!
+013	Yo! Council President.
+014	Uno. Don't you tire of playing so much UNO?
+015	I'm so hooked, sleeping feels like a waste of time.
+016	I'd truly like to know if anything is really that fun.
+017	Yeeeah!!! I woooon!!!
+018	I lost... I, of all people... But what is this strange feeling?
+019	That's the fun of UNO, the "No.1 card game"!
+020	Unbelievable... I lost, so why do I feel so satisfied?
+021	You're overdoing it. Everybody knows that already!!!
+022	That UNO is an amazing game you just can't quit!!
+023	It seems I was wrong. One cannot take games away from people.
+024	Made another UNO fan. Alright, time to head home!!!
+025	I lost! Now I look like a total fool...
+026	What's wrong? Weren't you going to teach me something?
+027	Fine. I'll come back. Wait for me, Mr. President!
+028	Hmph... As expected, games can't satisfy my heart.
+029	Ah... it's Uno. Doing well?
+030	Takami. Hey, what's wrong? You're usually snide. Now you're a saint.
+031	Don't talk like I'm dead. ...Well, I might as well be right now.
+032	Geez, snap out of it! I'll fire you up with a match!!
+033	Yo, Uno! What's up? Running around as usual?
+034	Takami... Something's a little off, but looks like you've recovered.
+035	Yeah. No use moping around. Alright, how about some UNO?
+036	You inviting me? Feels like an omen of something bad...
+037	You've perked up a bit. Heard any bad rumors about the council?
+038	Bad rumors?! Can anything be worse than Chitose leaving?!
+039	...Better leave him alone for a while.
+040	I feel pretty sharp today, if I say so myself.
+041	Takami, you're a new man. If the president saw, she'd... Oops?
+042	President? ...Mutter... Chi... Chito... Chitose...!
+043	.......Sorry, Takami. You were holding it together so well!
+044	Ahh, it's Mr. Uno!! Mr. Uno, listen!!
+045	Terumi!! And the disciplinary chief too. Weird combo.
+046	They say we can't play UNO at school anymore! What do we do~
+047	Eventually, all games shall be banned!!
+048	That's the rumor, huh. But banning all games is crazy.
+049	Mr. Uno, teach my thickheaded brother how fun UNO is!!
+050	Yaaay, it's Mr. Uno♥
+051	Yo, Terumi and the disciplinary chief! Getting along?
+052	Big Brother loves UNO now! Play with us, Mr. Uno!
+053	Alright! Let's play one for good luck!!
+054	Yaaay, it's Mr. Uno♥
+055	Yo, you two! Know where the council president is? I'm settling this!
+056	Lord Shion!! Is at work in the council room!!
+057	The council room. Thanks, disciplinary chief!
+058	KATSU~~!! Unooo, we meet again!!
+059	Hey, you two! Seen the council president? I wanna teach him UNO.
+060	Terumi saw the president going to the courtyard a bit ago.
+061	The courtyard? Thanks, Terumi!
+062	How about it, chief? UNO's great, right?
+063	Nnngh~ Exactly so! I cannot deny it! Terumi, your brother was wrong!
+064	Brother?! ...Terumi's big brother is the disciplinary chief?!
+065	Big Brother does whatever the president says. It's a pain.
+066	Mr. Uno, I don't want that to be my last UNO game. I wanna play more!
+067	Got it. I'll handle the council president! I'll protect UNO for sure!
+068	It's so fun after all~!! Right, Big Brother♥
+069	Nnngh~ It is indeed.
+070	With this many people loving it, I won't let it get banned!!
+071	Mr. Uno, make it so we can play UNO forever. Please♥
+072	President! You'll be in Los Angeles in 3 days. Go get hit on by surfers!!
+073	I'll keep it in mind. By the way, I heard an unpleasant rumor...
+074	Oh, they took back Miss Iitsuneno? Short-lived dream, President.
+075	Let me finish! The council president plans to rewrite school rules.
+076	That guy again~!! Things always get weird when he shows up.
+077	I don't know the details, but it looks like for our club,
+078	it's going to be bad news.
+079	It's my last favor before I leave Japan. Could you look into it?
+080	Hard to refuse when you put it like that. But it's that president.
+081	I don't think he'll be easy to deal with.
+082	At this rate, I can't see a bright future for the UNO Club.
+083	True, I can't just leave that jerk alone.
+084	Well, I'll give it my best!
+085	How is it? Can you do something about the council president?
+086	Can't say anything yet.
+087	I believe in you. It'll work out for sure.
+088	Oh, Hijiri. What's wrong? Why are you here?
+089	I just feel a little sick... I'll be fine, I'll feel better soon.
+090	Don't push yourself! Oh, maybe getting pumped with UNO will help.
+091	That's true. Then let's play a round right away.
+092	Oh, Hijiri. Feeling better?
+093	Yes. I envy how you're always so full of energy, Uno.
+094	Energy's my only strong point! How about getting pumped with UNO again?
+095	Yes, gladly.
+096	Thank you, Uno. I feel better now. ...But I have a bad feeling.
+097	The council dislikes our free school spirit and wants strict rules...
+098	So I heard. I'm looking into it too. President or not,
+099	I'll make him change his mind for sure! Relax, leave it to me!
+100	...Uno, you're so reliable.
+101	I'm sorry, Uno. I'm always causing you trouble...
+102	Nah, don't worry about it. That's what we're here for!
+103	Oh... ah, yes, of course...
+104	Heeey, Misa! I've got some business with you...
+105	Yes, yes♥ What is it? Shun-chan came all the way to see me...
+106	I've got a question. Actually, lately there's a bad rumor...
+107	Stooop! Remember? If you don't play with me, I won't tell.
+108	Shun-chan, you came again! I'm so moved~♥
+109	Geez, this is no time for that!! UNO's future is at stake!
+110	Geez, don't get so worked up! Calm your heart with some UNO!
+111	Hehe, that was fun! So what's your business? The council...?
+112	That's it. You know something?
+113	A little. The council's making a new rule, but for fun-lovers like us,
+114	it's not something to be happy about. We can't play UNO and stuff.
+115	Hey, that's a big deal! Tell me if you learn anything else.
+116	Okay, Shun-chan. I'll show you my charging power!
+117	Alright, time to attack the council again!
+118	Shun-chan... don't do anything too reckless.
+119	Someone's always worrying about you, you know.
+120	O-okay, I get it. Sometimes Misa sounds just like my mom...
+121	Oh my, Shun'ichi. Looking for something as usual?
+122	I'm looking for the council president. I've got a bone to pick!
+123	Protesting the new school rule, I bet. Fine, I'm on your side♥
+124	The council president is working in the council room. Go now!
+125	Thanks, Ms. Urara. Let's play UNO again!!
+126	Shun'ichi, running around as usual, I see.
+127	I've got business with the council president. I've got questions.
+128	Hmm, protesting that school rule. Fine, I'm on your side♥
+129	The council president should be taking a walk in the courtyard now.
+130	Thanks!! Ms. Urara. You're always so pretty!!
+131	Ah, Uno, it's terrible! Did you hear about the new school rule?
+132	Yeah, yeah! The "Game Ban Act". Like, gimme a break!
+133	Tell me the details.
+134	They say mahjong, hanafuda and betting pools are all banned!
+135	Those were always banned. Anyway, with games banned, naturally...
+136	The UNO Club can't be a club! I can't keep quiet about that!
+137	That's right, Shun'ichi. Maybe you can do something about it.

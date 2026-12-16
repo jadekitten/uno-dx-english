@@ -1,0 +1,227 @@
+000	Ah, Hijiri! Perfect timing!!
+001	What's wrong, Uno? You seem to be looking for something...
+002	Listen! Takami's a wreck, the president's not in the club room...
+003	Oh, Uno, please calm down. Why not play a round to settle down?
+004	Y-yeah, good idea.
+005	Hijiriii! Huff, huff, have you seen the president?!
+006	Uno, haven't you been running this whole time? Rest with a round?
+007	Y-y-yeah, good idea.
+008	I was thinking... Chitose cares about UNO more than anyone,
+009	so if you keep winning at UNO, I feel like you'll meet her.
+010	That's totally possible with her. Alright, leave UNO to me!
+011	Uno, good news! I found out where Chitose is!
+012	Really?! So where's that airhead president...
+013	I definitely saw her go into the gym!
+014	Um... Uno, by any chance are you looking for Chitose?
+015	I spoke with Chitose here a little while ago. About America...
+016	She said sorry she can't go to the Nationals... She seemed a bit sad.
+017	So the president was worried about the Nationals after all.
+018	It's so sudden... I'll be lonely not seeing her for half a year.
+019	You and the president are close, huh. That's kinda rough.
+020	But what's she planning to do? She's not quitting UNO, is she?
+021	Absolutely not! Chitose truly loves UNO...
+022	Did you find Chitose?
+023	I can't figure out where she is. You're close. Any ideas?
+024	She often told me her worries, but this time she said nothing...
+025	Sorry for worrying you, Hijiri. I'll find her for sure!!
+026	Oh, Sera! It's rare to see you here all alone.
+027	Actually, I have a favor to ask you, Uno.
+028	Whoa!! You beat me to it. So, what is it?
+029	Could you teach me UNO? I want to get good, like you, Uno.
+030	Sure! But you have to do me a favor after!!
+031	Hey, Sera!! Seen the president since then?
+032	The president hasn't come here.
+033	I see... Well, as thanks for looking, I'll teach you UNO.
+034	Chitose's nice, isn't she? Like a kind big sister.
+035	What? Now you sound like our resident gloom (Takami).
+036	A pretty big sister... You've got an energetic sister yourself, right?
+037	.................. I guess.
+038	Uno, some girls were gossiping earlier about where she is.
+039	Huh, really?! Where?
+040	The gym. She's supposedly in the gym.
+041	Thank you, Uno. That was good practice. So, your favor...
+042	Have you seen our president? I'm looking, but who knows where...
+043	Chitose? She's so ladylike and wonderful. I admire her.
+044	Hey now, flattering that airhead won't get you anything.
+045	That's not true. Chitose is popular with both guys and girls.
+046	Actually, I asked Chitose to teach me UNO. But,
+047	she said I should learn from you, since you're the club's ace.
+048	Huh, she gets it after all. Anyway, tell me if you see her!
+049	Thanks so much, even though you're in a hurry.
+050	We help each other out. Tell me if you find her!
+051	I'd like to talk with the president too. Say hi for me.
+052	Huh? It's Terumi. What are you doing here?
+053	Oh, it's Mr. Uno♥ Terumi's looking for someone!!
+054	What a coincidence. I'm actually looking for someone too.
+055	Yaaay!! Same as Mr. Uno♥ To celebrate, let's play UNO!!
+056	If that's the case, I'm in!
+057	Oh, Mr. Uno!! Mr. Uno, let's play UNO, UNO.
+058	Before that, I want to ask you...
+059	Nooo! UNO first! UNO, UNO!!
+060	Alright, if we're gonna play, let's go all out!!
+061	Mr. Uno, did you find the big sister who's the president?
+062	No leads. By the way, what's your big brother like, Terumi?
+063	Ufu, I'll introduce you next time!
+064	The pretty big sister president didn't come here! But,
+065	my big brother said she was in the gym.
+066	The gym?! Thanks, Terumi! Glad you got to see your brother!
+067	It's so fun~!! My heart was poundiiing♥
+068	Now that we've had fun, I wanna ask. Seen our president?
+069	The president is Miss Iitsuneno, the pretty big sister, right? I love her!
+070	But I don't know where she is. Maybe my big brother knows.
+071	Your big brother? So you're looking for your brother, Terumi?
+072	Yeah! He's usually in this room...
+073	Huh?! Who's your big brother, Terumi?
+074	Ehehe, he's really cool.
+075	The pretty big sister president didn't come here.
+076	Terumi, any idea...
+077	Nope, none at aaall!!
+078	Figures.
+079	Huh? Just you today, Takami? Where's the president?
+080	Uno, it's terrible! Chitose was chosen as "Miss Iitsuneno"!!
+081	"Miss Iitsuneno"?? What's that?
+082	It means the whole school picked her as the "No.1 girl at school"!!
+083	The president's No.1? ...There's gotta be prettier ones.
+084	Anyway, Takami, what's wrong? Aren't you happy?
+085	Of course not! Because of it, Chitose's going to Los Angeles!
+086	Los Angeles?! Awesome, she gets to go to Africa?
+087	It's America! And she's studying abroad for half a year!!
+088	Half a year? That's too long! Then she can't enter the Nationals!
+089	She's not so excited she'll forget UNO and run off to America, is she?
+090	So where's the president herself?
+091	We don't know, that's the problem!! Ahiii, Chitose-saaan!!
+092	...Guess I've gotta find her myself!! I'll knock some sense into her!
+093	Chitose~... Chitose's going to America~...
+094	Hey, Takami, quit moaning and search too.
+095	Uno~. You're my only hope right now~. Please~. Also...
+096	If you go around playing UNO and keep winning, Chitose might show up~
+097	For a guy who's usually so cocky, he's useless.
+098	She wasn't there again. Where is she? Hey Takami, any ideas?
+099	Chitose's going to America~... Where are you~?
+100	Uno... Maybe you just have to check every inch of the school?
+101	Can't be helped. Guess I'll steel myself!
+102	That airhead president! Making me go to all this trouble.
+103	Chitose~, Chitose~... Chitose's going to America~...
+104	Ah, it's no use... My heart's in turmoil, I can't think straight...
+105	I can't deal with this. I'm going.
+106	Going around, I found out the president's pretty popular.
+107	Of course she is~!! How could Chitose not be popular?
+108	Chitose~, Chitose~... Chitose's going to America~...
+109	...I was an idiot to ask you.
+110	Chitose... Chitose... Fufu, Chitose in my memories...
+111	Takamiii, wake the heck up~!!
+112	He's too annoying to deal with. I've gotta find the president!!
+113	Uno, is Chitose going around to all the club members?
+114	Yeah, seems like it.
+115	If so, she probably won't come back to a place she's already been.
+116	I see... Alright, I'll find her!
+117	Uno, what about Chitose?! Where is Chitose?!
+118	Shut up! Just be quiet and wait!
+119	Hurry up and catch Chitose~
+120	Maybe the president's napping here too, of all places.
+121	Oh, Shun-chan! You came chasing after me again♥
+122	No! Are you the only one slacking off here?
+123	Ah, Shun-chan, you're using my pure heart to get something again.
+124	If you want to know something, play UNO with me first, okay?
+125	Shun-chan, are you still looking for President Chitose?
+126	Misa, do you know anything?
+127	You know the deal, right? If you wanna ask, one round of UNO!!♥
+128	The president came all the way to see me. Why not wait too, Shun-chan?
+129	You know me. Waiting's not my style.
+130	Your behavior patterns haven't changed one bit since we were little.
+131	Shun-chan, good timing!! I heard where the president is.
+132	Nice, Misa! So, where is she?
+133	Some boys were gossiping that "Miss Iitsuneno went into the gym".
+134	That was fun! So, Shun-chan, what did you come here for?
+135	Whoa, nearly forgot. Misa, have you seen the president?
+136	Ah-ha~. Now that she's Miss Iitsuneno, you're interested, huh!
+137	How meeean! You're cheating when you've got your better half, me!!
+138	What are you saying! I just want to ask what she's doing about UNO!
+139	I saw President Chitose a bit ago. She said work hard while she's gone.
+140	Huh. So she hasn't forgotten about the club after all.
+141	Misa, do you know something?
+142	Not really, but knowing the president's personality...
+143	If you keep winning at UNO, Shun-chan, I bet she'll show up.
+144	Win like crazy and smoke her out, huh. Alright, let's do it!
+145	Yes!! Found you at last, President!
+146	Uno, huh... And here I was planning to go see you myself...
+147	Waiting's not my style. More importantly, I've got a question!
+148	I hear you're going to America, but what about UNO! As Miss Iitsuneno,
+149	you don't care about "UNO" anymore, do you?!
+150	Hey, don't make strange accusations.
+151	Me, not caring about UNO? There's no way that could happen.
+152	I'll test if those words are genuine!
+153	Presideeent! Let's play!!
+154	You're back. Fine, I accept your challenge.
+155	Looks like your feelings for UNO haven't changed, President! I'm relieved!
+156	Geez, I said so from the start. Well, I was a little giddy.
+157	I like being called "beautiful", and I want to see America, but...
+158	If you're serious about UNO, President, that's good enough for me.
+159	Even in America, even if you skip the Nationals, as long as you love UNO.
+160	Uno... I...
+161	Don't worry. Till you're back, we'll keep the club going strong!
+162	...Sorry. And thank you.
+163	Besides, you'll never be "Miss Whatever" again in your life.
+164	No way you can pass up this chance!
+165	Oh, so that's how it is? No souvenirs from America for you.
+166	Aww, that's not fair, Presideeent~!!
+167	Whoa, you're really fired up. What's gotten into you, President?
+168	Don't underestimate me. Before accusing me, polish your own skills!
+169	Huh? Nobody's here.
+170	Oh well, guess I'll try somewhere else...
+171	Oh my, if it isn't Shun'ichi♥ Your Ms. Urara is right he-re♥
+172	Whoa! Ms. Urara, why are you here...
+173	How rude. I'm a teacher, a TEA-CHER. I work in classrooms♥
+174	...Well, whatever. By the way, Ms. Urara, I wanted to ask...
+175	Is that how you ask a lady a favor? Boys like that need educating.
+176	If you show me a good time, I'll answer you♥
+177	Oh my, Shun'ichi. Did you come to see me again?
+178	Ms. Urara, have you heard anything about the president since then?
+179	Going to talk about other girls again? How boorish. I won't tell.
+180	Whoa, sorry, sorry, Ms. Urara! I'll play UNO, so cheer up!
+181	I'm jealous of Chitose. Becoming Miss Iitsuneno instead of me...
+182	Ms. Urara, think about your age. You're not a student anymore.
+183	Oh? Did you say something?
+184	N-no! Nothing at all...
+185	Oh, Shun'ichi. Good timing. I saw Chitose a moment ago.
+186	Huh?! Seriously?! So, where?
+187	Ahn, don't rush♥ That girl went to the gym.
+188	Now, what can I do for you? It's okay, don't be shy.
+189	I'm looking for our president. Have you seen her?
+190	I met her. I taught her some English know-how. And then...
+191	She asked me to look after the UNO Club, especially you♥
+192	What's that supposed to meeean~!!
+193	"Uno can't stand up to Ms. Urara, so please keep him out of trouble..."
+194	...she said♥ So, from now on, nice to me-et you♥
+195	P-President!! Thanks for thinking of me, but that's way too nosy~!!
+196	Even in a good mood, it's no fun telling my crush about another girl.
+197	Geez, quit teasing me, Ms. Urara!!
+198	Ahn, flying off the handle won't do. An ace must always stay cool.
+199	Mmm, when you put it that way...
+200	Like this, you won't be able to face Chitose. Pull yourself together.
+201	Yooo! If it isn't Shun'ichi. Why are you running?
+202	Yura! Rare to see you alone. Actually, I need a favor...
+203	Haha! I know, I know. You wanna play UNO, right? Sure, let's go!
+204	Grr, I hate this personality of mine that can't refuse a challenge!
+205	Alright, here we go!!
+206	Yo, Shun'ichi!! Still looking for Miss Iitsuneno?
+207	Don't say it like that!! I sound like a stalker. Find anything?
+208	Since we've met, let's enjoy some UNO first, okay?
+209	Yooo, Shun'ichi! Still haven't found Miss Iitsuneno?
+210	No luck at all.
+211	Could even I become Miss Iitsuneno? I know it's not really me.
+212	Oh, I know, Sera could probably win it.
+213	Oh, good point. Why not aim for it next year? I'll cheer for him!!
+214	Yo, Shun'ichi! I found out where Miss Iitsuneno is.
+215	Huh?! Seriously?! So, where?
+216	She walked toward the gym.
+217	Ahh, that was fun. See ya.
+218	W-wait a sec!! Yura, have you seen our president?
+219	Your president's that cool Miss Iitsuneno, right? Haven't seen her.
+220	Cool? Well, I get that more than "pretty". Is she really that great?
+221	I'm not into beauty contests, but I kinda admire her!
+222	Huh, the president's surprisingly popular.
+223	Ahh, that was fun. See ya.
+224	W-wait a sec!! What about the president?!
+225	She was walking around here a bit ago. Dunno where she went after.
+226	I see. Looks like she's still at school. Thanks, Yura!!

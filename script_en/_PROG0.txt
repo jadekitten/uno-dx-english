@@ -1,0 +1,92 @@
+# program '0' strings: file offset<TAB>text  (\n = newline). Packed by tools/progpatch.py
+6be60	1P: Pick character
+6be72	1P: Pick\nopponent
+6be8a	2P: Pick character
+6be9c	1P: Pick\npartner
+6beb4	1P: Pick\nrival team
+6becc	1P: Pick\nrival team 1
+6bee6	1P: Pick\nrival team 2
+6bf00	2P: Pick\npartner
+6bf18	1P: Pick\n1st partner
+6bf36	2P: Pick\n1st partner
+6bf54	1P: Pick\n2nd partner
+6bf72	2P: Pick\n2nd partner
+6c9b4	\n2P needs a 2nd control pad
+6c9da	\nTeams of 2, 2-3 teams
+6c9fe	\nTeams of 3, 2 teams
+6ca1e	1P and 2P are partners\nTeams of 2, 2-3 teams
+6ca58	1P and 2P are rivals\nTeams of 3, 2 teams
+6ca8e	\n4 players
+6caa0	\n6 players
+6cab2	\n1P vs 2P: skill and luck
+6cad4	The winner gets the points of\nall other players' cards
+6cb0c	Losers deduct the points of\ntheir leftover cards
+6cb42	When hit by Draw2 or Draw4, you\ncan stack the same card on it
+6cb82	First to pass the\ntarget score wins
+6cbae	Play a set number of games;\nhighest score wins
+72d04	Find club members Hijiri, Takami and Misa and play UNO. Beat them all to prove your skill to President Chitose.
+72d72	Find President Chitose and play UNO. Beat her to become a regular for the Nationals.
+72dd4	Go around the school and play UNO everywhere. Find out what everyone thinks of UNO.
+72e3c	Enter the student council's UNO tournament and see how far you can go.
+72e8e	Find the missing Chitose. Search the whole school and win at UNO. When you find her, knock some sense into her with UNO!
+72f12	Defend the UNO Club from President Shion Tonomiya.
+72f68	Select the backup RAM\nto save to.
+72f9c	Save where?
+72fb4	Save this record?
+72fe2	MAP
+72fea	Goal
+72ff6	Save
+72ffe	Move around the school map
+73024	Check what you need to clear
+73046	Save your progress
+739e0	Players
+739ea
+739ee	Int'l Rules
+739fa	Japan Rules
+73a06	Local Rules
+73a16	On
+73a1c	Off
+73a22	Games
+73a28
+73aa0	Shun
+73aa6	Chitose
+73aac	Shion
+73ab2	Hijiri
+73ab6	Misa
+73abc	Takami
+73ac2	Urara
+73ac6	Yura
+73acc	Sera
+73ad2	Sho
+73ad6	Terumi
+
+# setup-screen labels (no terminator; counts in table 0x6cce0)
+6cc44	Player
+6cc4e	Players
+6cc56	Partners
+6cc64	Teams
+6cc6c	Match Play
+6cc7c	Rules
+6cc82	Local Rules
+6cc90	Goal
+6cc9a	Target score?
+6cca8	How many games?
+
+# char-select count template (digit poked at word 0): "4 left"
+6bff0	left
+
+# setup bottom-bar values (were MSFONT; now drawn with OMEFONT)
+6cd08	1P
+6cd0e	2P
+6cd14	2
+6cd1a	3
+6cd20	4
+6cd26	5
+6cd2c	6
+6cd32	2 teams of 2
+6cd42	3 teams of 2
+6cd52	2 teams of 3
+6cd62	On
+6cd68	Off
+6cd6e	Int'l Rules
+6cd7a	Japan Rules
