@@ -1,0 +1,358 @@
+clip	char	tier	situation	english
+00	CTS	A	match start	Well then, are you ready?
+00	HJL	A	match start	Please enjoy yourself.
+00	JIN	A	match start	Here I go, here I go, here I go!
+00	MIS	A	match start	It's starting!
+00	SER	A	match start	Is everyone ready?
+00	SON	A	match start	Shall we savor this moment?
+00	SYI	A	match start	I'm taking this all the way!
+00	TER	A	match start	I'm gonna do my best!
+00	TKM	A	match start	I won't go easy on you.
+00	URR	A	match start	Teacher will take good care of you.
+00	YUR	A	match start	Yo! Alright, let's do this!
+01	CTS	A	match start (2)	The real game starts now.
+01	HJL	A	match start (2)	Um, I'll begin, then.
+01	JIN	A	match start (2)	I'll win!
+01	MIS	A	match start (2)	Okay, here goes!
+01	SER	A	match start (2)	Can I win this one too?
+01	SON	A	match start (2)	The curtain rises on a lovely show.
+01	SYI	A	match start (2)	First place is mine!
+01	TER	A	match start (2)	Let's hurry up and start!
+01	TKM	A	match start (2)	Let me show you my strategy.
+01	URR	A	match start (2)	Are you ready?
+01	YUR	A	match start (2)	Alright, full throttle!
+02	CTS	-	calls UNO	
+02	HJL	-	calls UNO	
+02	JIN	-	calls UNO	
+02	MIS	-	calls UNO	
+02	SER	-	calls UNO	
+02	SON	-	calls UNO	
+02	SYI	-	calls UNO	
+02	TER	-	calls UNO	
+02	TKM	-	calls UNO	
+02	URR	-	calls UNO	
+02	YUR	-	calls UNO	
+04	CTS	-	plays a card (grunt)	
+04	HJL	-	plays a card (grunt)	
+04	JIN	-	plays a card (grunt)	
+04	MIS	-	plays a card (grunt)	
+04	SER	-	plays a card (grunt)	
+04	SON	-	plays a card (grunt)	
+04	SYI	-	plays a card (grunt)	
+04	TER	-	plays a card (grunt)	
+04	TKM	-	plays a card (grunt)	
+04	URR	-	plays a card (grunt)	
+04	YUR	-	plays a card (grunt)	
+05	CTS	-	thinking	
+05	HJL	-	thinking	
+05	JIN	-	thinking	
+05	MIS	-	thinking	
+05	SER	-	thinking	
+05	SON	-	thinking	
+05	SYI	-	thinking	
+05	TER	-	thinking	
+05	TKM	-	thinking	
+05	URR	-	thinking	
+05	YUR	-	thinking	
+06	CTS	-	Draw 2	
+06	HJL	-	Draw 2	
+06	JIN	-	Draw 2	
+06	MIS	-	Draw 2	
+06	SER	-	Draw 2	
+06	SON	-	Draw 2	
+06	SYI	-	Draw 2	
+06	TER	-	Draw 2	
+06	TKM	-	Draw 2	
+06	URR	-	Draw 2	
+06	YUR	-	Draw 2	
+07	CTS	B	plays a card	Sorry!
+07	HJL	B	plays a card	Excuse me.
+07	JIN	-	plays a card	
+07	MIS	B	plays a card	This one!
+07	SER	B	plays a card	There!
+07	SON	B	plays a card	How about this?
+07	SYI	B	plays a card	Take that!
+07	TER	-	plays a card	
+07	TKM	B	plays a card	Here goes.
+07	URR	B	plays a card	I'll drive you wild.
+07	YUR	-	plays a card	
+08	CTS	-	Finish!	
+08	HJL	-	Finish!	
+08	JIN	-	Finish!	
+08	MIS	-	Finish!	
+08	SER	-	Finish!	
+08	SON	-	Finish!	
+08	SYI	-	Finish!	
+08	TER	-	Finish!	
+08	TKM	-	Finish!	
+08	URR	-	Finish!	
+08	YUR	-	Finish!	
+09	CTS	-	Wild	
+09	HJL	-	Wild	
+09	JIN	-	Wild	
+09	MIS	-	Wild	
+09	SER	-	Wild	
+09	SON	-	Wild	
+09	SYI	-	Wild	
+09	TER	-	Wild	
+09	TKM	-	Wild	
+09	URR	-	Wild	
+09	YUR	-	Wild	
+10	CTS	-	Draw 4	
+10	HJL	-	Draw 4	
+10	JIN	-	Draw 4	
+10	MIS	-	Draw 4	
+10	SER	-	Draw 4	
+10	SON	-	Draw 4	
+10	SYI	-	Draw 4	
+10	TER	-	Draw 4	
+10	TKM	-	Draw 4	
+10	URR	-	Draw 4	
+10	YUR	-	Draw 4	
+11	CTS	-	Red	
+11	HJL	-	Red	
+11	JIN	-	Red	
+11	MIS	-	Red	
+11	SER	-	Red	
+11	SON	-	Red	
+11	SYI	-	Red	
+11	TER	-	Red	
+11	TKM	-	Red	
+11	URR	-	Red	
+11	YUR	-	Red	
+12	CTS	-	Green	
+12	HJL	-	Green	
+12	JIN	-	Green	
+12	MIS	-	Green	
+12	SER	-	Green	
+12	SON	-	Green	
+12	SYI	-	Green	
+12	TER	-	Green	
+12	TKM	-	Green	
+12	URR	-	Green	
+12	YUR	-	Green	
+13	CTS	-	Blue	
+13	HJL	-	Blue	
+13	JIN	-	Blue	
+13	MIS	-	Blue	
+13	SER	-	Blue	
+13	SON	-	Blue	
+13	SYI	-	Blue	
+13	TER	-	Blue	
+13	TKM	-	Blue	
+13	URR	-	Blue	
+13	YUR	-	Blue	
+14	CTS	-	Yellow	
+14	HJL	-	Yellow	
+14	JIN	-	Yellow	
+14	MIS	-	Yellow	
+14	SER	-	Yellow	
+14	SON	-	Yellow	
+14	SYI	-	Yellow	
+14	TER	-	Yellow	
+14	TKM	-	Yellow	
+14	URR	-	Yellow	
+14	YUR	-	Yellow	
+15	CTS	-	Reverse	
+15	HJL	-	Reverse	
+15	JIN	-	Reverse	
+15	MIS	-	Reverse	
+15	SER	-	Reverse	
+15	SON	-	Reverse	
+15	SYI	-	Reverse	
+15	TER	-	Reverse	
+15	TKM	-	Reverse	
+15	URR	-	Reverse	
+15	YUR	-	Reverse	
+16	CTS	-	Skip	
+16	HJL	-	Skip	
+16	JIN	-	Skip	
+16	MIS	-	Skip	
+16	SER	-	Skip	
+16	SON	-	Skip	
+16	SYI	-	Skip	
+16	TER	-	Skip	
+16	TKM	-	Skip	
+16	URR	-	Skip	
+16	YUR	-	Skip	
+17	CTS	A	plays a card on someone	How about this?
+17	HJL	A	plays a card on someone	I'm sorry!
+17	JIN	-	plays a card on someone	
+17	MIS	A	plays a card on someone	Here you go!
+17	SER	A	plays a card on someone	Um, this one.
+17	SON	A	plays a card on someone	This suits you perfectly.
+17	SYI	A	plays a card on someone	Here I go!
+17	TER	A	plays a card on someone	I'll play it!
+17	TKM	A	plays a card on someone	This one, I think.
+17	URR	A	plays a card on someone	Accept it gratefully.
+17	YUR	A	plays a card on someone	How's that?
+18	CTS	A	plays a card on someone (2)	Here I come!
+18	HJL	A	plays a card on someone (2)	It's all I've got.
+18	JIN	-	plays a card on someone (2)	
+18	MIS	A	plays a card on someone (2)	Eat this!
+18	SER	A	plays a card on someone (2)	Sorry, but here.
+18	SON	A	plays a card on someone (2)	I dedicate this card to you.
+18	SYI	A	plays a card on someone (2)	Let's settle it with this!
+18	TER	A	plays a card on someone (2)	Don't get mad, okay?
+18	TKM	A	plays a card on someone (2)	Can't be helped.
+18	URR	A	plays a card on someone (2)	I'll play with you.
+18	YUR	A	plays a card on someone (2)	Go!
+19	CTS	B	UNO check	Gotcha, UNO check!
+19	HJL	B	UNO check	Um... UNO check.
+19	JIN	B	UNO check	Check!
+19	MIS	B	UNO check	Been waiting for this! UNO check!
+19	SER	B	UNO check	That's an UNO check.
+19	SON	B	UNO check	UNO check.
+19	SYI	B	UNO check	Whoa! That's an UNO check!
+19	TER	B	UNO check	Check, check!
+19	TKM	B	UNO check	Hey, UNO check.
+19	URR	B	UNO check	Naughty. UNO check!
+19	YUR	B	UNO check	Gotcha, UNO check!
+20	CTS	B	Challenge	Alright, challenge!
+20	HJL	B	Challenge	Sorry, I challenge.
+20	JIN	B	Challenge	Challenge!
+20	MIS	B	Challenge	Challenge!
+20	SER	B	Challenge	I'll challenge.
+20	SON	B	Challenge	A challenge, to your lovely eyes.
+20	SYI	B	Challenge	Here goes! Challenge!
+20	TER	B	Challenge	I'm gonna challenge!
+20	TKM	B	Challenge	I'll challenge that.
+20	URR	B	Challenge	Bad child. I challenge.
+20	YUR	B	Challenge	No backing down. Challenge!
+21	CTS	A	challenge succeeds	Mm-hm, just as I expected.
+21	HJL	A	challenge succeeds	Thank goodness.
+21	JIN	-	challenge succeeds	
+21	MIS	A	challenge succeeds	Yep, nailed it!
+21	SER	A	challenge succeeds	Even I can do it.
+21	SON	A	challenge succeeds	Heh, too easy.
+21	SYI	A	challenge succeeds	Alright, that's mine!
+21	TER	A	challenge succeeds	Yay!
+21	TKM	A	challenge succeeds	Naturally I knew.
+21	URR	A	challenge succeeds	You've been far too naughty.
+21	YUR	A	challenge succeeds	Of course.
+22	CTS	A	survives a challenge	Still too naive.
+22	HJL	A	survives a challenge	That was scary.
+22	JIN	-	survives a challenge	
+22	MIS	A	survives a challenge	Hehe, lucky!
+22	SER	A	survives a challenge	Phew, saved.
+22	SON	A	survives a challenge	A foolish ending.
+22	SYI	A	survives a challenge	Heh! Too bad!
+22	TER	A	survives a challenge	Wahoo!
+22	TKM	A	survives a challenge	You guessed wrong.
+22	URR	A	survives a challenge	Hehe, poor thing.
+22	YUR	A	survives a challenge	Hehe, too bad.
+23	CTS	A	own challenge fails	Eeeh?!
+23	HJL	A	own challenge fails	No!
+23	JIN	-	own challenge fails	
+23	MIS	-	own challenge fails	
+23	SER	A	own challenge fails	I messed up.
+23	SON	A	own challenge fails	What a thing to happen.
+23	SYI	A	own challenge fails	Dang it!
+23	TER	A	own challenge fails	Aww, so mean!
+23	TKM	A	own challenge fails	M-my theory...
+23	URR	A	own challenge fails	Teacher's in a pickle.
+23	YUR	A	own challenge fails	No way!
+24	CTS	A	caught out	Figures it didn't work.
+24	HJL	A	caught out	No!
+24	JIN	-	caught out	
+24	MIS	-	caught out	
+24	SER	A	caught out	It didn't work after all.
+24	SON	A	caught out	Oh, God.
+24	SYI	-	caught out	
+24	TER	A	caught out	I got found out!
+24	TKM	A	caught out	A t-tactical error.
+24	URR	A	caught out	Don't be mean!
+24	YUR	A	caught out	You got me!
+25	CTS	A	about to go out	Sorry to keep you! Now, let's settle this!
+25	HJL	A	about to go out	Just a little more.
+25	JIN	A	about to go out	Chesto!
+25	MIS	A	about to go out	Okay, I'm going out!
+25	SER	A	about to go out	Here I go.
+25	SON	A	about to go out	My time has begun.
+25	SYI	A	about to go out	Come and get me!
+25	TER	A	about to go out	Hmph! I won't lose!
+25	TKM	A	about to go out	Victory will be mine.
+25	URR	A	about to go out	I'm ready anytime.
+25	YUR	A	about to go out	There, this game's mine!
+26	CTS	A	wins	You're ten years too early to beat me.
+26	HJL	A	wins	I'm so happy!
+26	JIN	A	wins	All things are fleeting.
+26	MIS	A	wins	I win!
+26	SER	A	wins	I... won.
+26	SON	A	wins	Victory is always beautiful.
+26	SYI	A	wins	Yes!
+26	TER	A	wins	That was fun!
+26	TKM	A	wins	A victory of the intellect! Hahaha!
+26	URR	A	wins	Now, it's bedtime for children.
+26	YUR	A	wins	Woohoo! Hehe, the best!
+27	CTS	B	hit by a card	Hey!
+27	HJL	-	hit by a card	
+27	JIN	-	hit by a card	
+27	MIS	B	hit by a card	Mean!
+27	SER	B	hit by a card	No way...
+27	SON	B	hit by a card	How cold.
+27	SYI	B	hit by a card	Ouch!
+27	TER	B	hit by a card	No way!
+27	TKM	B	hit by a card	Th-this is nothing.
+27	URR	-	hit by a card	
+27	YUR	B	hit by a card	Yikes!
+28	CTS	B	hit by a card (2)	Oh no!
+28	HJL	B	hit by a card (2)	Stop!
+28	JIN	-	hit by a card (2)	
+28	MIS	B	hit by a card (2)	You're bullying me!
+28	SER	B	hit by a card (2)	Stop it.
+28	SON	B	hit by a card (2)	Wh-what?!
+28	SYI	B	hit by a card (2)	No fair!
+28	TER	B	hit by a card (2)	So mean!
+28	TKM	B	hit by a card (2)	You're kidding!?
+28	URR	B	hit by a card (2)	How cruel.
+28	YUR	B	hit by a card (2)	W-wait, time out!
+29	CTS	B	hit by a card (3)	Eeeh?!
+29	HJL	B	hit by a card (3)	Please forgive me.
+29	JIN	-	hit by a card (3)	
+29	MIS	B	hit by a card (3)	Hey, wait a sec!
+29	SER	B	hit by a card (3)	No!
+29	SON	B	hit by a card (3)	How dare you, to me!
+29	SYI	B	hit by a card (3)	The worst!
+29	TER	B	hit by a card (3)	Don't be mean!
+29	TKM	B	hit by a card (3)	What the heck is that!
+29	URR	B	hit by a card (3)	Stop it.
+29	YUR	B	hit by a card (3)	Stupid, stupid, stop it!
+30	CTS	B	hit by a card (4)	Not bad.
+30	HJL	-	hit by a card (4)	
+30	JIN	-	hit by a card (4)	
+30	MIS	B	hit by a card (4)	Boo, boo!
+30	SER	B	hit by a card (4)	Um...
+30	SON	B	hit by a card (4)	Boring.
+30	SYI	B	hit by a card (4)	Hey, hey!
+30	TER	-	hit by a card (4)	
+30	TKM	B	hit by a card (4)	Dirty trick.
+30	URR	B	hit by a card (4)	Oh my.
+30	YUR	B	hit by a card (4)	Huh?
+31	CTS	A	greeting on the map	So you came.
+31	HJL	A	greeting on the map	Ah, Uno!
+31	JIN	A	greeting on the map	Yo!
+31	MIS	A	greeting on the map	Yoo-hoo, Shun!
+31	SER	A	greeting on the map	Hello.
+31	SON	A	greeting on the map	Well, well.
+31	TER	A	greeting on the map	Hi!
+31	TKM	A	greeting on the map	Hah, so you came.
+31	URR	A	greeting on the map	Welcome.
+31	YUR	A	greeting on the map	Yo!
+32	CTS	A	greeting on the map (2)	Oh, Uno.
+32	HJL	A	greeting on the map (2)	Hello.
+32	JIN	-	greeting on the map (2)	
+32	MIS	A	greeting on the map (2)	Hi!
+32	SER	A	greeting on the map (2)	Hey, Uno.
+32	SON	A	greeting on the map (2)	We meet again.
+32	TER	-	greeting on the map (2)	
+32	TKM	A	greeting on the map (2)	You!
+32	URR	A	greeting on the map (2)	Hehe, over here.
+32	YUR	A	greeting on the map (2)	Yo!
+33	CTS	A	send-off	Good luck!
+33	HJL	A	send-off	Please be careful.
+33	MIS	A	send-off	Good luck!
+33	TER	A	send-off	Mr. Uno!
+33	TKM	A	send-off	Hey.
+34	TER	A	send-off (2)	Yay! It's Mr. Uno!
+34	TKM	A	send-off (2)	I'm counting on you.
