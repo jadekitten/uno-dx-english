@@ -58,6 +58,18 @@ def asm(org, prog):
         elif op=='bra':
             dd=(labels[a[0]]-(pc+4))//2; assert -2048<=dd<2048; w=0xA000|(dd&0xfff)
         elif op=='jsr': w=0x400B|R(a[0])<<8
+        elif op=='jmp': w=0x402B|R(a[0])<<8
+        elif op=='cmpeqi': w=0x8800|(a[0]&0xff)                          # cmp/eq #imm,r0
+        elif op=='sub': w=0x3008|R(a[1])<<8|R(a[0])<<4                 # Rn -= Rm
+        elif op=='dt': w=0x4010|R(a[0])<<8
+        elif op=='tst': w=0x2008|R(a[1])<<8|R(a[0])<<4
+        elif op=='or': w=0x200B|R(a[1])<<8|R(a[0])<<4
+        elif op=='ldb_inc': w=0x6004|R(a[1])<<8|R(a[0])<<4             # mov.b @Rm+,Rn
+        elif op=='ldl_inc': w=0x6006|R(a[1])<<8|R(a[0])<<4             # mov.l @Rm+,Rn
+        elif op=='ldw': w=0x6001|R(a[1])<<8|R(a[0])<<4                 # mov.w @Rm,Rn
+        elif op=='extuw': w=0x600D|R(a[1])<<8|R(a[0])<<4
+        elif op=='shll8': w=0x4018|R(a[0])<<8
+        elif op=='cmphs': w=0x3002|R(a[1])<<8|R(a[0])<<4               # T = Rn >= Rm unsigned
         elif op=='rts': w=0x000B
         elif op=='nop': w=0x0009
         elif op=='shlr8': w=0x4019|R(a[0])<<8

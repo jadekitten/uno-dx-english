@@ -16,3 +16,6 @@ __pycache__/
 *.chd
 *.cue
 *.iso
+mame/dbglog.txt
+mame/last.log
+mame/v*.txt

@@ -4,6 +4,7 @@ local cmds={}
 local cmdf=os.getenv("UNO_CMDS") or (base.."cmds.txt")
 for line in io.lines(cmdf) do if line:match("%S") and not line:match("^#") then table.insert(cmds,line) end end
 local ci,waitn,held,heldn,snapevery,f=1,0,nil,0,0,0
+local markn=0
 local fields={}
 for tag,p in pairs(manager.machine.ioport.ports) do for name,fld in pairs(p.fields) do
   if tag:find("ctrl1") then fields[(name:gsub("P1 ",""))]=fld end end end
@@ -14,9 +15,16 @@ local function dump(name)
       if #t>4096 then o:write(table.concat(t)) t={} end end o:write(table.concat(t)) o:close() end
   d("vdp1.bin",0x05C00000,0x80000); d("vdp2.bin",0x05E00000,0x80000); d("wrh.bin",0x06000000,0x100000); d("wrl.bin",0x00200000,0x100000)
   d("cram.bin",0x05F00000,0x1000)
+  d("vdp2reg.bin",0x05F80000,0x120)
 end
 emu.register_frame_done(function()
   f=f+1
+  if scann and scann>0 then
+    local sp=manager.machine.devices[":maincpu"].spaces["program"]
+    local o=io.open(base..scanf..scann..".bin","wb") local t={}
+    for i=0,0xFFFFF,4 do local v=sp:read_u32(0x06000000+i) t[#t+1]=string.char((v>>24)&255,(v>>16)&255,(v>>8)&255,v&255)
+      if #t>4096 then o:write(table.concat(t)) t={} end end o:write(table.concat(t)) o:close() scann=scann-1 end
+  if markn and markn>0 then markn=markn-1 manager.machine.debugger:command('printf "FRAME\\n"') end
   if snapevery>0 and f%snapevery==0 then manager.machine.video:snapshot() end
   if held then heldn=heldn-1 if heldn<=0 then fields[held]:set_value(0) held=nil waitn=4 end return end
   if waitn>0 then waitn=waitn-1 return end
@@ -30,5 +38,22 @@ emu.register_frame_done(function()
   elseif a=="save" then manager.machine:save(b)
   elseif a=="load" then manager.machine:load(b) waitn=2
   elseif a=="dump" then dump(b)
+  elseif a=="bp" then   -- bp ADDR [debugger action, defaults to logging pc/pr/r4 and continuing]
+    local dbg=manager.machine.devices[":maincpu"].debug
+    local act=c:match("^%S+%s+%S+%s+(.+)$") or 'printf "BP %08X PR=%08X R4=%08X R5=%08X R6=%08X\\n",pc,pr,r4,r5,r6; g'
+    dbg:bpset(tonumber(b,16),"",act)
+  elseif a=="dbg" then manager.machine.debugger:command(c:match("^%S+%s+(.+)$"))
+  elseif a=="conlog" then   -- conlog FILE: write the debugger console log
+    print("CONLOG", base..b) local o=io.open(base..b,"w") print("OPENED", tostring(o))
+    local ok,err=pcall(function() local dbg=manager.machine.debugger
+      o:write("state ",tostring(dbg.execution_state),"\n")
+      local cl=dbg.consolelog o:write("type ",type(cl)," n ",tostring(#cl),"\n")
+      for i=1,#cl do o:write(cl[i],"\n") end end)
+    print("PCALL", ok, tostring(err)) if not ok then o:write("ERR ",tostring(err),"\n") end o:close() print("CLOSED")
+  elseif a=="poke" then manager.machine.devices[":maincpu"].spaces["program"]:write_u32(tonumber(b,16),tonumber(c2,16))
+  elseif a=="mark" then markn=tonumber(b)
+  elseif a=="bpclear" then manager.machine.devices[":maincpu"].debug:bpclear()
+  elseif a=="scan" then   -- scan FILE: dump work RAM now and on the next 3 frames
+    scanf=b scann=4
   elseif a=="exit" then manager.machine:exit() end
 end)
