@@ -7,7 +7,7 @@
      normal-sprite command (LUT colour mode, RGB entries: VDP2 SPCTL has SPCLMD=1) to SGL 0x060664A0(cmd, Z).
      OMEFONT can't be used: the game unloads it (VRAM + low-RAM data) for matches.
    Code + data live in 0x0605F000.. (zero in the file and in every RAM dump taken).
-   usage: python captions.py [files_out/0] [tiers=A] [preview.png]"""
+   usage: python captions.py [files_out/0] [tiers=AB] [preview.png]"""
 import sys,os,struct,json; sys.path.insert(0,os.path.dirname(__file__))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -167,7 +167,7 @@ def preview(layouts, chars, out):
                     if g[yy,xx]: sh.putpixel((x+xx, n*40+4+(y0-Y0)+line*LINEH+yy), col[g[yy,xx]][:3])
     sh.save(out)
 
-def main(path='files_out/0', tiers='A', prev=None):
+def main(path='files_out/0', tiers='AB', prev=None):
     recs,atlas,chars,layouts=build(set(tiers))
     if prev: preview(layouts,chars,prev)
     code,lab=asm(ORG,program(0,0,0)+[('align4',),('bytes','IDX',b'')])

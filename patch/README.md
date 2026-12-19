@@ -17,8 +17,8 @@ Only the data track changes, so for split tracks keep the audio track .bin files
 From a CHD: `chdman extractcd -i "Uno DX (Japan).chd" -o "Uno DX (Japan).cue" -ob "Uno DX (Japan).bin"`,
 apply the merged-bin patch, then optionally `chdman createcd -i <patched .cue> -o "Uno DX (English).chd"`.
 
-Results: patched Track 01 CRC32 537ac2df, patched merged bin CRC32 46e35a74.
+Results: patched Track 01 CRC32 d6cba7a1, patched merged bin CRC32 20fc6a2b.
 
 What is translated: all dialogue and menus, the match text, and the pre-drawn menu, scoreboard and name
-graphics, plus English captions for the in-match voice lines (match start, challenges,
+graphics, plus English captions for the in-match voice lines (match start, challenges, UNO checks,
 wins and similar; card calls such as "UNO!" are left uncaptioned). The opening/ending videos have no speech or on-screen text, so they need no subtitles.
