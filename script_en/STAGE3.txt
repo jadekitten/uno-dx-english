@@ -46,10 +46,10 @@
 045	You wretch! Do you mock me?!
 046	Whoa, don't get mad! If you know it, play with me.
 047	Yo! I'm back.
-048	Well, well, if it isn't Uno. I hear Sho has been in your care.
+048	Well, well, if it isn't Uno. I hear Jin has been in your care.
 049	Oh, the president's here too. Perfect. Wanna play UNO?
 050	KATSU~~!!! You wretch!!! How dare you speak so to Lord Shion!
-051	Stop it, Sho. Let's hear what our guest has to say.
+051	Stop it, Jin. Let's hear what our guest has to say.
 052	Alright, that's the spirit!
 053	You're pretty good. But you get a little sloppy at the end.
 054	Training your body's good, but training at UNO helps too.

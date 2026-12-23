@@ -57,7 +57,7 @@
 73ac2	Urara
 73ac6	Yura
 73acc	Sera
-73ad2	Sho
+73ad2	Jin
 73ad6	Terumi
 
 # setup-screen labels (no terminator; counts in table 0x6cce0)

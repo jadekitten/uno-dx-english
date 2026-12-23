@@ -1,6 +1,6 @@
 000	Ah, Hijiri! Perfect timing!!
 001	What's wrong, Uno? You seem to be looking for something...
-002	Listen! Takami's a wreck, the president's not in the club room...
+002	Listen! Takami's a wreck, the president's not in the club room, I got KATSU'd...
 003	Oh, Uno, please calm down. Why not play a round to settle down?
 004	Y-yeah, good idea.
 005	Hijiriii! Huff, huff, have you seen the president?!
@@ -67,7 +67,7 @@
 066	The gym?! Thanks, Terumi! Glad you got to see your brother!
 067	It's so fun~!! My heart was poundiiing♥
 068	Now that we've had fun, I wanna ask. Seen our president?
-069	The president is Miss Iitsuneno, the pretty big sister, right? I love her!
+069	The president is Miss Iitokono, the pretty big sister, right? I love her!
 070	But I don't know where she is. Maybe my big brother knows.
 071	Your big brother? So you're looking for your brother, Terumi?
 072	Yeah! He's usually in this room...
@@ -78,8 +78,8 @@
 077	Nope, none at aaall!!
 078	Figures.
 079	Huh? Just you today, Takami? Where's the president?
-080	Uno, it's terrible! Chitose was chosen as "Miss Iitsuneno"!!
-081	"Miss Iitsuneno"?? What's that?
+080	Uno, it's terrible! Chitose was chosen as "Miss Iitokono"!!
+081	"Miss Iitokono"?? What's that?
 082	It means the whole school picked her as the "No.1 girl at school"!!
 083	The president's No.1? ...There's gotta be prettier ones.
 084	Anyway, Takami, what's wrong? Aren't you happy?
@@ -131,10 +131,10 @@
 130	Your behavior patterns haven't changed one bit since we were little.
 131	Shun-chan, good timing!! I heard where the president is.
 132	Nice, Misa! So, where is she?
-133	Some boys were gossiping that "Miss Iitsuneno went into the gym".
+133	Some boys were gossiping that "Miss Iitokono went into the gym".
 134	That was fun! So, Shun-chan, what did you come here for?
 135	Whoa, nearly forgot. Misa, have you seen the president?
-136	Ah-ha~. Now that she's Miss Iitsuneno, you're interested, huh!
+136	Ah-ha~. Now that she's Miss Iitokono, you're interested, huh!
 137	How meeean! You're cheating when you've got your better half, me!!
 138	What are you saying! I just want to ask what she's doing about UNO!
 139	I saw President Chitose a bit ago. She said work hard while she's gone.
@@ -146,7 +146,7 @@
 145	Yes!! Found you at last, President!
 146	Uno, huh... And here I was planning to go see you myself...
 147	Waiting's not my style. More importantly, I've got a question!
-148	I hear you're going to America, but what about UNO! As Miss Iitsuneno,
+148	I hear you're going to America, but what about UNO! As Miss Iitokono,
 149	you don't care about "UNO" anymore, do you?!
 150	Hey, don't make strange accusations.
 151	Me, not caring about UNO? There's no way that could happen.
@@ -179,7 +179,7 @@
 178	Ms. Urara, have you heard anything about the president since then?
 179	Going to talk about other girls again? How boorish. I won't tell.
 180	Whoa, sorry, sorry, Ms. Urara! I'll play UNO, so cheer up!
-181	I'm jealous of Chitose. Becoming Miss Iitsuneno instead of me...
+181	I'm jealous of Chitose. Becoming Miss Iitokono instead of me...
 182	Ms. Urara, think about your age. You're not a student anymore.
 183	Oh? Did you say something?
 184	N-no! Nothing at all...
@@ -204,20 +204,20 @@
 203	Haha! I know, I know. You wanna play UNO, right? Sure, let's go!
 204	Grr, I hate this personality of mine that can't refuse a challenge!
 205	Alright, here we go!!
-206	Yo, Shun'ichi!! Still looking for Miss Iitsuneno?
+206	Yo, Shun'ichi!! Still looking for Miss Iitokono?
 207	Don't say it like that!! I sound like a stalker. Find anything?
 208	Since we've met, let's enjoy some UNO first, okay?
-209	Yooo, Shun'ichi! Still haven't found Miss Iitsuneno?
+209	Yooo, Shun'ichi! Still haven't found Miss Iitokono?
 210	No luck at all.
-211	Could even I become Miss Iitsuneno? I know it's not really me.
+211	Could even I become Miss Iitokono? I know it's not really me.
 212	Oh, I know, Sera could probably win it.
 213	Oh, good point. Why not aim for it next year? I'll cheer for him!!
-214	Yo, Shun'ichi! I found out where Miss Iitsuneno is.
+214	Yo, Shun'ichi! I found out where Miss Iitokono is.
 215	Huh?! Seriously?! So, where?
 216	She walked toward the gym.
 217	Ahh, that was fun. See ya.
 218	W-wait a sec!! Yura, have you seen our president?
-219	Your president's that cool Miss Iitsuneno, right? Haven't seen her.
+219	Your president's that cool Miss Iitokono, right? Haven't seen her.
 220	Cool? Well, I get that more than "pretty". Is she really that great?
 221	I'm not into beauty contests, but I kinda admire her!
 222	Huh, the president's surprisingly popular.

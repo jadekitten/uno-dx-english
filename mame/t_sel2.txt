@@ -1,0 +1,63 @@
+wait 1200
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+wait 60
+press A 6
+wait 180
+press A 6
+wait 180
+press A 6
+wait 180
+press Down 6
+wait 60
+press A 6
+wait 180
+press A 6
+wait 180
+press A 6
+wait 180
+press A 6
+wait 180
+press A 6
+wait 180
+press A 6
+wait 240
+wait 600
+press Right 6
+wait 30
+press A 6
+wait 120
+press A 6
+wait 120
+wait 300
+wait 600
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+wait 200
+press A 6
+save rsel
+snap
+exit

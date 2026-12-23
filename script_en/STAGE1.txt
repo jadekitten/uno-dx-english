@@ -94,7 +94,7 @@
 093	!? What do you want?
 094	KATSU~~!!! You there! You're UNO Club first-year Shun'ichi Uno?!
 095	Yeah, that's me! Need something, old man?
-096	I'm no old man! I am disciplinary chief, third-year Sho Kagura!
+096	I'm no old man! I am disciplinary chief, third-year Jin Kagura!
 097	Today you've been summoned by the council president! To his office!
 098	Dunno what this is about, but I've got no time for you! See ya.
 099	Then I'll take you by force. Nuhaaaah!!!

@@ -3,7 +3,7 @@
 002	Oh, what? It's EVENING now. A lady dresses for evening♥
 003	Do you like it, Shun'ichi? Or don't you? Fufufu...
 004	Now then, UNO! WILD DRAW 4!!
-005	Whoa, I challenge that! And it's a success! Too sweet, Ms. Urara!!
+005	Whoa, I challenge that! And it's a success! Nice try, Ms. Urara!!
 006	Go ahead, take a look at my hand. Come on♥
 007	Wah! Why are you keeping your cards in your cleavage?!
 008	Come now, Shun'ichi. Look as much as you like. Come on♥
@@ -157,7 +157,7 @@
 156	And then I'll take you as my bride♥
 157	Terumi!! Your brother is in terrible trouble!!
 158	Okay, Big Brother! Make up your mind!
-159	I-I am Sho Kagura. Hobby: martial arts. Favorite game: U... UNO.
+159	I-I am Jin Kagura. Hobby: martial arts. Favorite game: U... UNO.
 160	Oh, what a coincidence. I like UNO too.
 161	........Nnnnngh~ T-Terumi!! It's no good!
 162	Geez, Big Brother! No whining!
@@ -198,7 +198,7 @@
 197	His power to force stuff through is amazing... but that's petty, prez.
 198	Thank you. Everyone, thank you so much.
 199	Ugh. I got burned for playing seriously.
-200	Miss Iitsuneno, hm? The UNO Club must have been quite surprised.
+200	Miss Iitokono, hm? The UNO Club must have been quite surprised.
 201	But to think a trifle like UNO could be so popular.
 202	I underestimated it as a mere game... I can't leave it alone any longer.
 203	If games like UNO keep growing more popular, it will become troublesome.

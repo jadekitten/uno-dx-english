@@ -2,7 +2,7 @@
 001	Oh, Uno. You seem to be in a hurry. Is something wrong?
 002	Not really. It's nothing.
 003	You wretch!! How dare you be so rude to Lord Shion!!
-004	Stop it, Sho. You mustn't get angry at every word a commoner says.
+004	Stop it, Jin. You mustn't get angry at every word a commoner says.
 005	...I can't keep up with these guys.
 006	By the way, Uno. You're a mere "club", yet you call it a "team"?
 007	I'm in a hurry. See ya!

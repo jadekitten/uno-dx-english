@@ -1,9 +1,12 @@
-"""captions.py: in-match voice captions (own glyph atlas + direct SGL sprite submission).
-   * every PlayVoice literal (0x06005AF0, r4 = "XXXnnn.PCM") -> VHOOK: stores r4 in ST, jumps on.
-   * the match draw function's Z-setter call (literal 0x060137F4; FHOOK acts only when r4 = 0x12C0000, the
-     other user passes 0x1270000): on a new filename look up the caption (code table x clip); on a hit copy
-     the atlas (LUT + outlined 16x16 4bpp glyphs) to VDP1 VRAM 0x7C000 (above the match's allocator top
-     0x3F760, below its limit 0x7FEF7) and start the timer.  While the timer runs, each glyph is sent as a
+"""captions.py: voice captions in matches and story scenes (own glyph atlas + direct SGL sprites).
+   * every PlayVoice literal (0x06005AF0, r4 = "XXXnnn.PCM") -> VHOOK: stores r4 and the frame count in ST,
+     jumps on.
+   * one Z-setter call per drawn frame (ZLITS: match, club-room scene, location scenes; FHOOK acts only when
+     r4 = 0x12C0000): on a new filename look up the caption (code table x clip) and copy the atlas (LUT +
+     outlined 16x16 4bpp glyphs) to VDP1 VRAM 0x7C000 (match allocator top 0x3F760, limit 0x7FEF7).  Nothing
+     is drawn when the scene's allocator top is above 0x7C000.  The caption shows while (frames since the
+     voice started) < duration, so a voice played where nothing is hooked just expires.  After a gap in
+     drawn frames (scene change) the atlas is copied again.  Each glyph is sent as a
      normal-sprite command (LUT colour mode, RGB entries: VDP2 SPCTL has SPCLMD=1) to SGL 0x060664A0(cmd, Z).
      OMEFONT can't be used: the game unloads it (VRAM + low-RAM data) for matches.
    Code + data live in 0x0605F000.. (zero in the file and in every RAM dump taken).
@@ -12,11 +15,11 @@ import sys,os,struct,json; sys.path.insert(0,os.path.dirname(__file__))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from vwfpatch import asm, BASE
-ORG=0x0605F000; LIMIT=0x06064F00
-PLAY=0x06005AF0; ZSET=0x06007F4C; ZLIT=0x060137F4; SETSPR=0x060664A0; FRAMECNT=0x0606AF90
+ORG=0x0605F000; LIMIT=0x06064800
+PLAY=0x06005AF0; ZSET=0x06007F4C; ZLITS=(0x060137F4,0x0603DA38,0x0603B254); VTOP=0x0607ACBC; SETSPR=0x060664A0; FRAMECNT=0x0606AF90
 VRAM=0x7C000; VRAM_END=0x7FEF8
 CODES=['CTS','HJL','JIN','MIS','SER','SON','SYI','TER','TKM','URR','YUR']
-NCLIP=40; LINEW=216; MAXLINES=2; X0=-112; Y0=-110; LINEH=15; ZCAP=0x00320000
+NCLIP=40; LINEW=216; MAXLINES=2; X0=-112; Y0=-111; LINEH=13; ZCAP=0x00320000
 FONT='C:/Windows/Fonts/tahomabd.ttf'; SIZE=12; BASEL=11; SPACEW=4
 
 def clip_frames(char, clip):
@@ -87,7 +90,8 @@ def build(tiers):
 def program(DATA, ATLAS, NWORDS):
     return [
      'VHOOK:',
-     ('ldl_pc','LST','r1'),('stl','r4','r1'),('ldl_pc','LPLAY','r0'),('jmp','r0'),('nop',),
+     ('ldl_pc','LST','r1'),('stl','r4','r1'),('ldl_pc','LFRAME2','r2'),('ldl','r2','r2'),('stl_disp','r2',16,'r1'),
+     ('ldl_pc','LPLAY','r0'),('jmp','r0'),('nop',),
      'FHOOK:',
      ('ldl_pc','LZDEF','r1'),('cmpeq','r1','r4'),('bt','go'),
      'tail:',
@@ -95,11 +99,13 @@ def program(DATA, ATLAS, NWORDS):
      'go:',
      ('push','r4'),('sts_pr_push',),('push','r8'),('push','r9'),('push','r10'),('push','r11'),('push','r12'),('push','r13'),
      ('ldl_pc','LST','r8'),
-     # a gap in match frames (match ended / new scene) cancels a running caption
+     ('ldl_pc','LVTOP','r1'),('ldl','r1','r1'),('ldl_pc','LVRAM','r2'),('cmphs','r2','r1'),('bf','room'),
+     ('bra','quit'),('nop',),
+     'room:',
      ('ldl_pc','LFRAME','r1'),('ldl','r1','r1'),('ldl_disp',12,'r8','r2'),('stl_disp','r1',12,'r8'),
-     ('sub','r2','r1'),('movi',4,'r2'),('cmphs','r2','r1'),('bf','fresh'),
-     ('movi',0,'r0'),('stl_disp','r0',8,'r8'),
-     'fresh:',
+     ('sub','r2','r1'),('movi',4,'r2'),('cmphs','r2','r1'),('bf','nogap'),
+     ('bsr','upload'),('nop',),
+     'nogap:',
      ('ldl','r8','r2'),('tst','r2','r2'),('bt','todraw'),
      ('movi',0,'r0'),('stl','r0','r8'),('stl_disp','r0',8,'r8'),
      ('ldb_inc','r2','r0'),('extub','r0','r0'),('shll8','r0'),
@@ -119,13 +125,10 @@ def program(DATA, ATLAS, NWORDS):
      ('ldl_pc','LIDX','r1'),('ldw_r0idx','r1','r0'),('extuw','r0','r0'),('tst','r0','r0'),('bt','todraw'),
      ('ldl_pc','LDATA','r1'),('add','r1','r0'),('stl_disp','r0',4,'r8'),
      ('ldw','r0','r1'),('extuw','r1','r1'),('stl_disp','r1',8,'r8'),
-     # upload LUT + glyphs to VDP1 VRAM
-     ('ldl_pc','LATLAS','r1'),('ldl_pc','LVRAM','r2'),('ldl_pc','LNW','r3'),
-     'up:',
-     ('ldl_inc','r1','r0'),('stl','r0','r2'),('addi',4,'r2'),('dt','r3'),('bf','up'),
+     ('bsr','upload'),('nop',),
      'draw:',
-     ('ldl_disp',8,'r8','r0'),('tst','r0','r0'),('bt','out'),
-     ('addi',-1,'r0'),('stl_disp','r0',8,'r8'),
+     ('ldl_disp',12,'r8','r1'),('ldl_disp',16,'r8','r2'),('sub','r2','r1'),      # frames since the voice started
+     ('ldl_disp',8,'r8','r2'),('cmphs','r2','r1'),('bt','out'),
      ('ldl_disp',4,'r8','r12'),
      ('ldw_disp_r0',2,'r12'),('mov','r0','r11'),('addi',4,'r12'),
      ('ldl_pc','LCMD','r13'),('ldl_pc','LX0','r10'),('ldl_pc','LSRC','r9'),
@@ -139,15 +142,21 @@ def program(DATA, ATLAS, NWORDS):
      ('mov','r11','r0'),('stw_r0_disp',14,'r13'),
      ('mov','r13','r4'),('ldl_pc','LZCAP','r5'),('ldl_pc','LSETSPR','r0'),('jsr','r0'),('nop',),
      ('bra','gl'),('nop',),
+     'quit:',
      'out:',
      ('pop','r13'),('pop','r12'),('pop','r11'),('pop','r10'),('pop','r9'),('pop','r8'),('lds_pr_pop',),
      ('bra','tail'),('pop','r4'),
+     'upload:',                                                 # LUT + glyphs -> VDP1 VRAM
+     ('ldl_pc','LATLAS','r1'),('ldl_pc','LVRAM','r2'),('ldl_pc','LNW','r3'),
+     'up:',
+     ('ldl_inc','r1','r0'),('stl','r0','r2'),('addi',4,'r2'),('dt','r3'),('bf','up'),
+     ('rts',),('nop',),
      ('align4',),
      ('long','LST','ST'),('long','LPLAY',PLAY),('long','LZDEF',0x012C0000),('long','LZSET',ZSET),
      ('long','LCODES','CODES'),('long','LIDX','IDX'),('long','LDATA',DATA),
      ('long','LATLAS',ATLAS),('long','LVRAM',0x25C00000+VRAM),('long','LNW',NWORDS),
-     ('long','LCMD','CMD'),('long','LX0',X0&0xffffffff),('long','LSRC',(VRAM+32)//8),('long','LZCAP',ZCAP),('long','LSETSPR',SETSPR),('long','LFRAME',FRAMECNT),
-     ('bytes','ST',bytes(16)),
+     ('long','LCMD','CMD'),('long','LX0',X0&0xffffffff),('long','LSRC',(VRAM+32)//8),('long','LZCAP',ZCAP),('long','LSETSPR',SETSPR),('long','LFRAME',FRAMECNT),('long','LFRAME2',FRAMECNT),('long','LVTOP',VTOP),
+     ('bytes','ST',bytes(20)),
      # normal sprite, LUT colour mode (+ECD), COLR = LUT address/8, 16x16
      ('bytes','CMD',struct.pack('>16H',0,0,0x0088,VRAM//8,0,0x0210,0,0,0,0,0,0,0,0,0,0)),
      ('bytes','CODES',b''.join(struct.pack('>I',int.from_bytes(c.encode(),'big')) for c in CODES)),
@@ -186,7 +195,8 @@ def main(path='files_out/0', tiers='AB', prev=None):
     for i in range(0,len(p)-3,4):
         if struct.unpack('>I',p[i:i+4])[0]==PLAY and not (o<=i<o+len(blob)): p[i:i+4]=struct.pack('>I',lab['VHOOK']); n+=1
     assert n==36,n
-    zl=ZLIT-BASE; assert struct.unpack('>I',p[zl:zl+4])[0]==ZSET; p[zl:zl+4]=struct.pack('>I',lab['FHOOK'])
+    for z in ZLITS:
+        zl=z-BASE; assert struct.unpack('>I',p[zl:zl+4])[0]==ZSET; p[zl:zl+4]=struct.pack('>I',lab['FHOOK'])
     open(path,'wb').write(p)
     print('captions: %d lines, %d glyphs, %d bytes at %08x-%08x (ST %08x), %d PlayVoice refs hooked'%(
         len(recs),len(chars),len(blob),ORG,ORG+len(blob),lab['ST'],n))

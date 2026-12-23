@@ -57,6 +57,8 @@ def asm(org, prog):
             dd=(labels[a[0]]-(pc+4))//2; assert -128<=dd<128; w=(0x8900 if op=='bt' else 0x8B00)|(dd&0xff)
         elif op=='bra':
             dd=(labels[a[0]]-(pc+4))//2; assert -2048<=dd<2048; w=0xA000|(dd&0xfff)
+        elif op=='bsr':
+            dd=(labels[a[0]]-(pc+4))//2; assert -2048<=dd<2048; w=0xB000|(dd&0xfff)
         elif op=='jsr': w=0x400B|R(a[0])<<8
         elif op=='jmp': w=0x402B|R(a[0])<<8
         elif op=='cmpeqi': w=0x8800|(a[0]&0xff)                          # cmp/eq #imm,r0

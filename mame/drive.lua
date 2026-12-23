@@ -51,6 +51,9 @@ emu.register_frame_done(function()
       for i=1,#cl do o:write(cl[i],"\n") end end)
     print("PCALL", ok, tostring(err)) if not ok then o:write("ERR ",tostring(err),"\n") end o:close() print("CLOSED")
   elseif a=="poke" then manager.machine.devices[":maincpu"].spaces["program"]:write_u32(tonumber(b,16),tonumber(c2,16))
+  elseif a=="loadbin" then   -- loadbin FILE ADDR: copy a file (relative to mame/) into memory
+    local sp=manager.machine.devices[":maincpu"].spaces["program"] local h=io.open(base..b,"rb") local q=h:read("a") h:close()
+    for i=1,#q do sp:write_u8(tonumber(c2,16)+i-1,q:byte(i)) end
   elseif a=="mark" then markn=tonumber(b)
   elseif a=="bpclear" then manager.machine.devices[":maincpu"].debug:bpclear()
   elseif a=="scan" then   -- scan FILE: dump work RAM now and on the next 3 frames

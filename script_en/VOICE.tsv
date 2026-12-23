@@ -8,7 +8,7 @@ clip	char	tier	situation	english
 00	SYI	A	match start	I'm taking this all the way!
 00	TER	A	match start	I'm gonna do my best!
 00	TKM	A	match start	I won't go easy on you.
-00	URR	A	match start	Teacher will take good care of you.
+00	URR	A	match start	I'll take good care of you.
 00	YUR	A	match start	Yo! Alright, let's do this!
 01	CTS	A	match start (2)	The real game starts now.
 01	HJL	A	match start (2)	Um, I'll begin, then.
@@ -239,18 +239,18 @@ clip	char	tier	situation	english
 22	SYI	A	survives a challenge	Heh! Too bad!
 22	TER	A	survives a challenge	Wahoo!
 22	TKM	A	survives a challenge	You guessed wrong.
-22	URR	A	survives a challenge	Hehe, poor thing.
+22	URR	A	survives a challenge	Fufu, poor thing.
 22	YUR	A	survives a challenge	Hehe, too bad.
 23	CTS	A	own challenge fails	Eeeh?!
 23	HJL	A	own challenge fails	No!
 23	JIN	-	own challenge fails	
 23	MIS	-	own challenge fails	
 23	SER	A	own challenge fails	I messed up.
-23	SON	A	own challenge fails	What a thing to happen.
+23	SON	A	own challenge fails	How can this be?
 23	SYI	A	own challenge fails	Dang it!
 23	TER	A	own challenge fails	Aww, so mean!
 23	TKM	A	own challenge fails	M-my theory...
-23	URR	A	own challenge fails	Teacher's in a pickle.
+23	URR	A	own challenge fails	Oh dear, whatever shall I do?
 23	YUR	A	own challenge fails	No way!
 24	CTS	A	caught out	Figures it didn't work.
 24	HJL	A	caught out	No!
@@ -332,7 +332,7 @@ clip	char	tier	situation	english
 31	CTS	A	greeting on the map	So you came.
 31	HJL	A	greeting on the map	Ah, Uno!
 31	JIN	A	greeting on the map	Yo!
-31	MIS	A	greeting on the map	Yoo-hoo, Shun!
+31	MIS	A	greeting on the map	Yoo-hoo, Shun-chan!
 31	SER	A	greeting on the map	Hello.
 31	SON	A	greeting on the map	Well, well.
 31	TER	A	greeting on the map	Hi!
@@ -347,7 +347,7 @@ clip	char	tier	situation	english
 32	SON	A	greeting on the map (2)	We meet again.
 32	TER	-	greeting on the map (2)	
 32	TKM	A	greeting on the map (2)	You!
-32	URR	A	greeting on the map (2)	Hehe, over here.
+32	URR	A	greeting on the map (2)	Fufu, over here.
 32	YUR	A	greeting on the map (2)	Yo!
 33	CTS	A	send-off	Good luck!
 33	HJL	A	send-off	Please be careful.

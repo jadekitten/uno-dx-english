@@ -10,9 +10,10 @@ HEART=432
 RESERVED=set(range(160,197))|set(range(245,260))   # fullwidth digits, A-Z, punctuation (pages 5,6,8,9)
 BLANK_RES=(247,248)                                   # 「 」 drawn by speaker-tag / box code: blank in English
 # speaker tags are built in code from 2 codes (+「): first code -> whole-name sprite, others -> blank
-NAMES=[(0x0700,'Shun',2),(0x0702,'Chitose',2),(0x0704,'Shion',2),(0x0706,'Hijiri',1),(0x0708,'Misa',2),
-       (0x0709,'Takami',2),(0x070a,'Urara',1),(0x070b,'Yura',2),(0x070d,'Sera',2),(0x070e,'Sho',1),(0x070f,'Terumi',2)]
-BLANK_CODES=(0x0701,0x0703,0x0705,0x0707,0x070c)
+NAMES=[(0x0700,'Shun',2),(0x0702,'Chitose',2),(0x0704,'Shion',2),(0x0706,'Hijiri',2),(0x0708,'Misa',2),
+       (0x0709,'Takami',2),(0x070a,'Urara',2),(0x070b,'Yura',2),(0x070d,'Sera',2),(0x070e,'Jin',2),(0x070f,'Terumi',2),
+       (0x0e27,'Okita',2),(0x0c11,'Minoru',2)]      # event-only speakers
+BLANK_CODES=(0x0701,0x0703,0x0705,0x0707,0x070c,0x0e28)
 NAMESLOTS=sum(nc+1 for _,_,nc in NAMES)+1
 VRAM=57600
 def page_entries(d):
