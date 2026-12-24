@@ -1,0 +1,49 @@
+# debug menu: L+R+Z on mode select, start the top entry (MainGame), A+B+C+Start back to the title
+wait 1200
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+press Start 6
+wait 90
+wait 60
+hold L
+hold R
+wait 10
+hold Z
+wait 12
+release Z
+release L
+release R
+wait 150
+peek 0607D204
+snap
+press A 6
+wait 900
+peek 0607D204
+snap
+hold A
+hold B
+hold C
+hold Start
+wait 10
+release A
+release B
+release C
+release Start
+wait 900
+peek 0607D204
+snap
+exit

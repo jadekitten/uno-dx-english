@@ -61,5 +61,6 @@ def main():
     import labelpatch; labelpatch.main('files_out/0'); labelpatch.count_template('files_out/0'); labelpatch.ms_redirect('files_out/0')
     import captions; captions.main('files_out/0')
     import creditpatch; creditpatch.main()
+    import debugpatch; debugpatch.main('files_out/0')
     print('errors',errs)
 main()

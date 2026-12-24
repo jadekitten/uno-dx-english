@@ -17,7 +17,31 @@ Only the data track changes, so for split tracks keep the audio track .bin files
 From a CHD: `chdman extractcd -i "Uno DX (Japan).chd" -o "Uno DX (Japan).cue" -ob "Uno DX (Japan).bin"`,
 apply the merged-bin patch, then optionally `chdman createcd -i <patched .cue> -o "Uno DX (English).chd"`.
 
-Results: patched Track 01 CRC32 829b19d9, patched merged bin CRC32 ee205de6.
+Results: patched Track 01 CRC32 92e4ebd4, patched merged bin CRC32 3ba166f2.
+
+## Debug menu
+
+The developers' "DEBUG MODE" menu is still in the game, but the original never opens it. In this version:
+**on the Mode Select screen (Free UNO / Partner UNO / Advance UNO / OPTION), hold L + R and press Z.**
+Don't hold buttons while the console starts: that opens the Saturn's own memory manager, which can erase saves.
+
+- Up/Down picks a line, Left/Right changes it.
+- Put the cursor back on the top line (`Goto PROGRAM`) and press A to start that part of the game
+  (`MainGame` = a match with the settings below it, `EventDemo` = the scene in `Event No.`, `StaffRoll` = credits).
+- To leave: `Goto PROGRAM = RuleSelect` and A goes to the title screen. During a match, A + B + C + Start does too;
+  pressed in the debug menu itself, it leaves the game for the Saturn's CD player (the developers' own behavior).
+
+Action Replay style code, for the original Japanese disc or this version (press L + R + Z, and no other button, on Mode Select):
+
+```
+D607ACB0 0098
+1607D206 0011
+```
+
+The first line checks the buttons, the second starts the menu. It was only tested in an emulator; a real
+Action Replay cartridge may also need a master code, which is not included. Use it on Mode Select only.
+
+## What is translated
 
 What is translated: all dialogue and menus, the match text, and the pre-drawn menu, scoreboard and name
 graphics, the cast list and final card of the credits, plus English captions for the voice lines in matches

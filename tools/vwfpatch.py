@@ -62,6 +62,7 @@ def asm(org, prog):
         elif op=='jsr': w=0x400B|R(a[0])<<8
         elif op=='jmp': w=0x402B|R(a[0])<<8
         elif op=='cmpeqi': w=0x8800|(a[0]&0xff)                          # cmp/eq #imm,r0
+        elif op=='andi': w=0xC900|(a[0]&0xff)                            # and #imm,r0
         elif op=='sub': w=0x3008|R(a[1])<<8|R(a[0])<<4                 # Rn -= Rm
         elif op=='dt': w=0x4010|R(a[0])<<8
         elif op=='tst': w=0x2008|R(a[1])<<8|R(a[0])<<4

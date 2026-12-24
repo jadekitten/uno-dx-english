@@ -24,6 +24,10 @@ emu.register_frame_done(function()
     local o=io.open(base..scanf..scann..".bin","wb") local t={}
     for i=0,0xFFFFF,4 do local v=sp:read_u32(0x06000000+i) t[#t+1]=string.char((v>>24)&255,(v>>16)&255,(v>>8)&255,v&255)
       if #t>4096 then o:write(table.concat(t)) t={} end end o:write(table.concat(t)) o:close() scann=scann-1 end
+  if arc then   -- Action Replay codes, applied every frame (D = only run the next code if the word matches, 1 = write word)
+    local sp=manager.machine.devices[":maincpu"].spaces["program"] local skip=false
+    for _,q in ipairs(arc) do local ad=tonumber(q[1]:sub(2),16) local t=q[1]:sub(1,1)
+      if skip then skip=false elseif t=="D" then skip=sp:read_u16(ad)~=q[2] elseif t=="1" then sp:write_u16(ad,q[2]) end end end
   if markn and markn>0 then markn=markn-1 manager.machine.debugger:command('printf "FRAME\\n"') end
   if snapevery>0 and f%snapevery==0 then manager.machine.video:snapshot() end
   if held then heldn=heldn-1 if heldn<=0 then fields[held]:set_value(0) held=nil waitn=4 end return end
@@ -58,5 +62,9 @@ emu.register_frame_done(function()
   elseif a=="bpclear" then manager.machine.devices[":maincpu"].debug:bpclear()
   elseif a=="scan" then   -- scan FILE: dump work RAM now and on the next 3 frames
     scanf=b scann=4
+  elseif a=="hold" then fields[b]:set_value(1)        -- hold BTN / release BTN: several buttons at once
+  elseif a=="release" then fields[b]:set_value(0)
+  elseif a=="peek" then print(string.format("PEEK f%d %s=%08X",f,b,manager.machine.devices[":maincpu"].spaces["program"]:read_u32(tonumber(b,16))))
+  elseif a=="arcode" then arc={} for x,y in c:gmatch("(%x%x%x%x%x%x%x%x) (%x%x%x%x)") do arc[#arc+1]={x,tonumber(y,16)} end   -- arcode D6xxxxxx vvvv 16xxxxxx vvvv
   elseif a=="exit" then manager.machine:exit() end
 end)
